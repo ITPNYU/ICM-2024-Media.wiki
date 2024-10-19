@@ -66,7 +66,7 @@ sketch, and answer these questions to complete the assignment:
 2. What worked?
 3. What didn’t work, and what steps did you take to try to solve the issue?**
 4. Did any code-related questions come up for you?
-5. Be sure to [cite your sources](https://github.com/ITPNYU/ICM-2024-Media/wiki/Homework-Ellen#citation-guidelines).
+5. Be sure to [cite your sources](https://github.com/ITPNYU/ICM-2024-Media/wiki/Homework-Ellen-06#citation-guidelines).
 
 Submit the creative assignments using [our homework form](https://forms.gle/6W29Go6EjeHbt8vC8)*.
 
