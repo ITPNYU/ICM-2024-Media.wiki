@@ -1,0 +1,3 @@
+| Useful links |
+|---------|
+| - [Syllabus first half](https://github.com/ITPNYU/ICM-2024-Code)<br>- [Syllabus second half](https://github.com/ITPNYU/ICM-2024-media)<br>- [Video lecture on Coding Train](https://thecodingtrain.com/tracks/code-programming-with-p5-js)<br>- [Class resources and assignments](https://github.com/ITPNYU/ICM-2024-Code/wiki/Homework-Nun-07)<br>- [p5.js Web Editor](https://editor.p5js.org/)<br>- [p5.js References](https://p5js.org/reference/)<br>- [Office hours (Nun)](https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ1xTExAA8o8yddvli9hl358F5XaPOsHZjkR7bapOd6bP4qEBGoCz2aCCSlHIV17WjPKcdaEC70q) |
