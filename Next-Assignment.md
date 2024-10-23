@@ -3,6 +3,7 @@
    - [Pixels Part 1](https://github.com/ITPNYU/ICM-2023-Media/blob/master/weeks/01_pixels.md)
    - [All the ways to work with images](https://editor.p5js.org/icm4.0/sketches/_PURMKMsH)
    - [Red canvas, pixel-by-pixel](https://editor.p5js.org/icm4.0/sketches/-nkG6HPIr)
+   - [Copy cat](https://editor.p5js.org/icm4.0/sketches/EdpIVDSqU)
    - [Converting x,y to i](https://editor.p5js.org/icm4.0/sketches/UkFZnKDee3)
    - [Pixelated cat with get(x,y)](https://editor.p5js.org/icm4.0/sketches/P7INyIg9B)
    - [Slow pixelated video mirror with get()](https://editor.p5js.org/icm4.0/sketches/OGSIfgFgy) | [Faster version with pixels[] array](https://editor.p5js.org/icm4.0/sketches/ZsjXSIVi0)
