@@ -1,12 +1,12 @@
 ICM Section 05 • Thursdays 12:10PM - 2:40PM EST in Room 407
 
-## Contents
-
 ## Weeks 1 - 7 Code
 
 - [ICM-2024-Code](https://github.com/ITPNYU/ICM-2024-Code)
 
 - [Homework Weeks 1 - 7](https://github.com/ITPNYU/ICM-2024-Code/wiki/Homework-John-Henry-05)
+
+## Contents
 
 - [Week 8 Images](#week-8-images)
   <!-- - [Week 9 Video](#week-9-video) -->
