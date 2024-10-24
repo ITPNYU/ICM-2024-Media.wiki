@@ -92,9 +92,13 @@ All assignments are **due the night before class**
 
 - Complete the Practice questions [in this Week 8 Exercises document](https://docs.google.com/document/d/1NR8HEm1JQSz59m09Xqd59mRowSN97bqqXfqQzs17IqI/edit?tab=t.0)
 
-- CREATE • Create and/or manipulate an image or video at the pixel level to create an alternative of the reality depicted in the source image. Describe in 1-3 keywords how your image feels different from the source image. Create a blog post documenting your work.
+- CREATE •
+<!-- • Create and/or manipulate an image or video at the pixel level to create an alternative of the reality depicted in the source image. Describe in 1-3 keywords how your image feels different from the source image. Create a blog post documenting your work. -->
 
-  - Submit your assignment on [our homework form](https://forms.gle/hKcFygpJhZ2boUR5A).
+- Work in pairs. Due in 2 weeks. Create and/or manipulate an image or video at the pixel level to create an alternative of the reality depicted in the source image. Describe in 1-3 keywords how your image feels different from the source image. For next week submit your work in progress and be prepared to talk about your what you plan to do next, and your progress so far. Create a blog post documenting your work.
+- Consult resources from syllabus for inspiration. [Pixels Week 1](https://github.com/ITPNYU/ICM-2024-Media/blob/master/weeks/01_pixels.md) | [Pixels Week 2](https://github.com/ITPNYU/ICM-2024-Media/blob/master/weeks/02_pixels.md)
+
+- Submit your assignment on [our homework form](https://forms.gle/hKcFygpJhZ2boUR5A).
 
 ### Watch video tutorials
 
