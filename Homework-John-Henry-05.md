@@ -41,6 +41,8 @@ All assignments are **due the night before class**
 
 ## Week 8 Images
 
+### [Week 8 Slides](https://docs.google.com/presentation/d/1_HaOkvTnLUiSWcQkG7bPBDY4O9SqmxvkGLQdJU51MlE/edit#slide=id.p)
+
 **Resources:**
 
 - [Week 8 syllabus - Pixels as Data](https://github.com/ITPNYU/ICM-2024-Media/blob/master/weeks/01_pixels.md)
@@ -53,8 +55,6 @@ All assignments are **due the night before class**
 
   - [Video 11.1 capturing your webcam ](https://thecodingtrain.com/tracks/pixels/pixels/createCapture) ~10 min
   - [Video 11.3 The Pixel Array - p5.js Tutorial](https://thecodingtrain.com/tracks/pixels/more-p5/pixel-array)
-
-### [Week 8 Slides](https://docs.google.com/presentation/d/1_HaOkvTnLUiSWcQkG7bPBDY4O9SqmxvkGLQdJU51MlE/edit#slide=id.p)
 
 ### Demos
 
