@@ -10,7 +10,7 @@
 
 ## Contents
 - [About Our Section](https://github.com/ITPNYU/ICM-2024-Media/wiki/Homework-Ellen#about-our-section)
-- Week 8 • Oct 29 • Images, Pixels, Color
+- [Week 8 • Oct 29 • Images, Pixels, Color](https://github.com/ITPNYU/ICM-2024-Media/wiki/Homework-Ellen-06#week-8--oct-29--images-pixels-color)
 - Week 9 • Nov 5 • Video and Pose Estimation
 - Week 10 • Nov 12 • Sound Synthesis
 - Week 11 • Nov 19 • Data of Sound, Texts, APIs
