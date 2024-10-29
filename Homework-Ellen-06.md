@@ -151,8 +151,8 @@ regions](https://editor.p5js.org/enickles/sketches/3LnRaojSa)
 - [Canvas pixel array](https://editor.p5js.org/enickles/sketches/RCv3mcg7m)
 - [Image pixel array - change pixel
 color](https://editor.p5js.org/enickles/sketches/vOAIJ5XyT)
-- [Pixelated image using pixel array - just get pixel
-color](https://editor.p5js.org/enickles/sketches/wz1nTGnbJ)
+- [Pixelated image using pixel array - get pixel
+color to draw a shape](https://editor.p5js.org/enickles/sketches/wz1nTGnbJ)
 - Color
   - [Color functions](https://editor.p5js.org/enickles/sketches/ndi2_RD4_)
   - [HSB vs HSL](https://editor.p5js.org/enickles/sketches/Yig1zl6EK)
