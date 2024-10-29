@@ -184,6 +184,9 @@ Huang
 - [Joiners](https://www.google.com/search?q=David+Hockney%E2%80%99s+%E2%80%9CJoiners%E2%80%9D&client=firefox-b-1-d&source=lnms&tbm=isch&sa=X&ved=2ahUKEwiyz_m4idPsAhVEMt8KHRFxA_kQ_AUoAXoECA4QAw&biw=1304&bih=938) by David
 Hockney
 - [Garbage Selfie](https://www.jennyodell.com/garbage.html) by Jenny Odell
+- First 1/3 of [Coding Challenge: Slitscan Time Displacement
+Effect](https://thecodingtrain.com/challenges/164-slitscan) using the
+[`copy()`](https://p5js.org/reference/#/p5.Image/copy) function with images by Coding Train 
 - [Interactive Easter Egg using `copy()`](https://www.instagram.com/nahuel.gerth/p/C0tLOBzsKTu/?img_index=2) by Nahuel Gerth
 - [Pushin' Pusheen Pixels Tutorial](https://github.com/itpresidents/icm-help-sessions-2020/blob/master/session-06/session-06-example.md) by August
 Luhrs
@@ -191,9 +194,6 @@ Luhrs
 Challenge](https://thecodingtrain.com/challenges/102-2d-water-ripple) by Coding Train, [p5
 version](https://editor.p5js.org/enickles/sketches/fQw37M5rs) by Lisa
 Jamhoury
-- First 1/3 of [Coding Challenge: Slitscan Time Displacement
-Effect](https://thecodingtrain.com/challenges/164-slitscan) using the
-[`copy()`](https://p5js.org/reference/#/p5.Image/copy) function with images by Coding Train 
 - *Free NYTimes subscription via
 [NYU](https://guides.nyu.edu/blog/NYU-Libraries-Launches-Free-Access-to-New-York-Times-and-Wall-Street-Journal)
 
