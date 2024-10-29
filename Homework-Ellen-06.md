@@ -233,8 +233,8 @@ Jamhoury
       - [(Introducing) ml5.js 1.0 (using FaceMesh)](https://thecodingtrain.com/tracks/ml5js-beginners-guide/ml5/0-introduction/patt-vira)
         - Part 1: Intro by Dan Shiffman ~20min
         - Part 2: Guest Conductor Patt Vira ~35min (OPTIONAL, uses vectors)
-      - [Pose Estimation with ml5.js](https://thecodingtrain.com/tracks/ml5js-beginners-guide/ml5/7-bodypose/pose-detection)
-   ~22min
+      - [Pose Estimation with ml5.js](https://thecodingtrain.com/tracks/ml5js-beginners-guide/ml5/7-bodypose/pose-detection) ~22min
+      - [Hand Pose Detection with ml5.js](https://www.youtube.com/watch?v=vfNHdVbE-l4) ~16min
   - (OPTIONAL) [Coding Train: Live Video and createCapture](https://thecodingtrain.com/tracks/pixels/pixels/createCapture)
     on video photo booths, pixel mirrors, painting with pixels, and slit-scan
     video ~1hr 20min
