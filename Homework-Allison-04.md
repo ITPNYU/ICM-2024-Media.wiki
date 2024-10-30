@@ -68,7 +68,7 @@ Due in two weeks: Make a project that manipulates images or video on the pixel l
 * Copying pixels
 * Slit-scan cameras
 * Off-screen graphics
-* [PoseNet example](https://learn.ml5js.org/#/reference/posenet)
+* [PoseNet example](https://docs.ml5js.org/#/reference/bodypose) w/ml5 and video
 
 ### Assignment
 
