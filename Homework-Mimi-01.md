@@ -8,6 +8,7 @@
    - [Mirror](https://editor.p5js.org/icm4.0/sketches/wP4mP8Ij4)
    - [Slit-scan](https://editor.p5js.org/icm4.0/sketches/zCLTiQ4su)
    - [Slit-scan video](https://editor.p5js.org/icm4.0/sketches/Cx6rvfvQD)
+   - [Time Delay] (https://editor.p5js.org/icm4.0/sketches/C7ojb8xqQ)
    - [Color Theory Examples](https://github.com/ITPNYU/ICM-2024-Media/blob/master/weeks/02_pixels.md#examples-for-computational-color)
 
 * DO:
