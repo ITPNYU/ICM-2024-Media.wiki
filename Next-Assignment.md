@@ -6,11 +6,13 @@
    - [Mirror](https://editor.p5js.org/icm4.0/sketches/wP4mP8Ij4)
    - [Slit-scan](https://editor.p5js.org/icm4.0/sketches/zCLTiQ4su)
    - [Slit-scan video](https://editor.p5js.org/icm4.0/sketches/Cx6rvfvQD)
+   - [Time Delay](https://editor.p5js.org/icm4.0/sketches/C7ojb8xqQ)
    - [Color Theory Examples](https://github.com/ITPNYU/ICM-2024-Media/blob/master/weeks/02_pixels.md#examples-for-computational-color)
 
 * DO:
    - Work in pairs. Due next week. Manipulate an image or video **at the pixel level***. No sound. The image should change over the course of the minute. What is revealed? What is lost? Use the properties of color to focus our attention. 
    - Demo your experience in class:
+      - If the change happens through user interaction, plan out the interaction ahead of time so the change is both intentional and repeatable. We will experience each project 2x.
       - Use the p5 editor's _**fullscreen**_ link to show your project fullscreen. You can access it through the File >> Share menu.
       - Use `createCanvas(windowWidth, windowHeight);`
       - Position and size screen elements in relation to the canvas width and height.
