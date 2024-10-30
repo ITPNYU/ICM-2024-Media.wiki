@@ -12,7 +12,7 @@
    - Work in pairs. Due next week. Manipulate an image or video **at the pixel level***. No sound. The image should change over the course of the minute. What is revealed? What is lost? Use the properties of color to focus our attention. 
    - Demo your experience in class:
       - Use the p5 editor's _**fullscreen**_ link to show your project fullscreen. You can access it through the File >> Share menu.
-      - Use createCanvas(windowWidth, windowHeight);
+      - Use `createCanvas(windowWidth, windowHeight);`
       - Position and size screen elements in relation to the canvas width and height.
       - If your image is not big enough to fill the entire screen, be mindful about the color you select for the canvas.
    - Create a blog post documenting your work. Address / include the following:
