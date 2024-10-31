@@ -9,7 +9,7 @@ ICM Section 05 • Thursdays 12:10PM - 2:40PM EST in Room 407
 ## Contents
 
 - [Week 8 Images](#week-8-images)
-  <!-- - [Week 9 Video](#week-9-video) -->
+- [Week 9 Video](#week-9-video)
   <!-- - [Week 10 Sound Analysis](#week-10-sound-analysis) -->
   <!-- - [Week 11 Sound Synthesis](#week-11-sound-synthesis) -->
   <!-- - [Week 12 Text Data](#week-12-text-data) -->
@@ -93,8 +93,6 @@ All assignments are **due the night before class**
 - Complete the Practice questions [in this Week 8 Exercises document](https://docs.google.com/document/d/1NR8HEm1JQSz59m09Xqd59mRowSN97bqqXfqQzs17IqI/edit?tab=t.0)
 
 - CREATE •
-<!-- • Create and/or manipulate an image or video at the pixel level to create an alternative of the reality depicted in the source image. Describe in 1-3 keywords how your image feels different from the source image. Create a blog post documenting your work. -->
-
 - Work in pairs. Due in 2 weeks. Create and/or manipulate an image or video at the pixel level to create an alternative of the reality depicted in the source image. Describe in 1-3 keywords how your image feels different from the source image. For next week submit your work in progress and be prepared to talk about your what you plan to do next, and your progress so far. Create a blog post documenting your work.
 - Consult resources from syllabus for inspiration. [Pixels Week 1](https://github.com/ITPNYU/ICM-2024-Media/blob/master/weeks/01_pixels.md) | [Pixels Week 2](https://github.com/ITPNYU/ICM-2024-Media/blob/master/weeks/02_pixels.md)
 
@@ -119,5 +117,63 @@ All assignments are **due the night before class**
   - [Video 11.6 Painting with Pixels](https://thecodingtrain.com/tracks/pixels/pixels/painting-with-pixels)
   - [Video 11.7 slit-scan video](https://thecodingtrain.com/tracks/pixels/pixels/slit-scan)
   <!-- - [Video 11.8: Video Effects with Seriously.js](https://www.youtube.com/watch?v=jdKep6jo7b0&list=PLRqwX-V7Uu6aKKsDHZdDvN6oCJ2hRY_Ig&index=8) -->
+
+---
+
+## Week 9 Video
+
+### [Week 9 Slides](https://docs.google.com/presentation/d/1bInb3czLKU8ajsTbwCl29hVZAj1-MEx9-GPmhAq5Sfc/edit#slide=id.p)
+
+### Resources
+
+- [01_pixels - Week 8 syllabus resources](https://github.com/ITPNYU/ICM-2024-Media/blob/master/weeks/01_pixels.md)
+- [Week 8 sketches](https://editor.p5js.org/jht1493/collections/XKr_AXpaT)
+- [02_pixels - Week 9 syllabus resources](https://github.com/ITPNYU/ICM-2024-Media/blob/master/weeks/02_pixels.md)
+- [Week 9 sketches](https://editor.p5js.org/jht1493/collections/4fE4Q_kUE)
+
+#### prior ml5js tutorials
+
+- machine learning algorithms:
+  - [Video 7.1 ml5.js: Pose Estimation with PoseNet](https://thecodingtrain.com/tracks/archive/archive/ml5/1-finding-keypoints) ~15min
+    - [docs ml5js posenet - ](https://archive-docs.ml5js.org/#/reference/posenet)
+
+#### latest ml5js tutorials
+
+- [ml5.js 1.0 and Guest Conductor Patt Vira](https://thecodingtrain.com/tracks/ml5js-beginners-guide/ml5/0-introduction/patt-vira) ~55min
+
+- [A Beginner's Guide to Machine Learning in JavaScript with ml5.js](https://thecodingtrain.com/tracks/ml5js-beginners-guide) ~24min
+
+- [image-classification](https://thecodingtrain.com/tracks/ml5js-beginners-guide/ml5/1-classification/image-classification) ~31min
+
+- [pose-detection](https://thecodingtrain.com/tracks/ml5js-beginners-guide/ml5/7-bodypose/pose-detection) ~21min
+
+#### latest ml5js documentation
+
+- [ml5js.org](https://docs.ml5js.org/#/)
+
+- [bodypose example](https://docs.ml5js.org/#/reference/bodypose)
+
+### p5videoKit
+
+- [p5VideoKit - a dashboard for mixing video in the browser](https://jht1493.net/p5videoKit/demo/)
+
+### Class Exercise
+
+- composing and re-mixing algorithms
+
+- DOM Kit
+  - [3.5 DOM Kit slider checkbox select](https://editor.p5js.org/jht9629-nyu/sketches/UYiQ_IKf2)
+- pixel algorithms
+  - [11.3 The Pixel Array](https://editor.p5js.org/jht9629-nyu/sketches/a0HDzoroq)
+  - [11.4 Brightness Mirror](https://editor.p5js.org/jht9629-nyu/sketches/1DfZ5dRU1)
+  - [11.6 Painting with Pixels](https://editor.p5js.org/jht9629-nyu/sketches/sd8fP5xtL)
+  <!-- - [103-fire-effect](https://thecodingtrain.com/tracks/pixels/103-fire-effect) -->
+
+### Assignment due the night before our next class:
+
+- CREATE •
+- Work in pairs - continue from last week. Create and/or manipulate an image or video at the pixel level to create an alternative of the reality depicted in the source image. Describe in 1-3 keywords how your image feels different from the source image. Create a blog post documenting your work.
+
+- Submit your assignment on [our homework form](https://forms.gle/hKcFygpJhZ2boUR5A).
 
 ---
