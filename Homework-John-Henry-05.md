@@ -125,9 +125,9 @@ All assignments are **due the night before class**
 ### Resources
 
 - [01_pixels - Week 8 syllabus resources](https://github.com/ITPNYU/ICM-2024-Media/blob/master/weeks/01_pixels.md)
-- [Week 8 sketches](https://editor.p5js.org/jht1493/collections/XKr_AXpaT)
+<!-- - [Week 8 sketches](https://editor.p5js.org/jht1493/collections/XKr_AXpaT) -->
 - [02_pixels - Week 9 syllabus resources](https://github.com/ITPNYU/ICM-2024-Media/blob/master/weeks/02_pixels.md)
-- [Week 9 sketches](https://editor.p5js.org/jht1493/collections/4fE4Q_kUE)
+<!-- - [Week 9 sketches](https://editor.p5js.org/jht1493/collections/4fE4Q_kUE) -->
 
 #### prior ml5js tutorials
 
