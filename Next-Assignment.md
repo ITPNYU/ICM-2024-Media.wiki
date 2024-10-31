@@ -17,6 +17,7 @@
       - Use `createCanvas(windowWidth, windowHeight);`
       - Position and size screen elements in relation to the canvas width and height.
       - If your image is not big enough to fill the entire screen, be mindful about the color you select for the canvas.
+      - Look at Rothko's Cat for [sample code](https://editor.p5js.org/icm4.0/sketches/QhaSfqTDZ).
    - Create a blog post documenting your work. Address / include the following:
       - Choose 2-5 words to describe how the image changes over time. Think about how the words answer the questions: What is is revealed, what is lost?
       - Links to other projects that serve as references, inspiration, or deal with similar ideas as your piece.
