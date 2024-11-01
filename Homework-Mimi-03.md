@@ -30,7 +30,6 @@
 
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code)
-   * B & Chloe -- [B's Blog](), [starry Night](https://editor.p5js.org/wethanybu/full/Yw6_tD8_N)
 
 ***
 
