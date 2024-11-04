@@ -31,7 +31,7 @@
    * [More sound stuff](https://github.com/ITPNYU/ICM-2024-Media/blob/master/weeks/03_sound.md)
 
 #### Homework Links
-   * Yafira Martinez & Beverly Yip -- [Digital Metamorphosis: Transforming Van Gogh’s Starry Night](https://electrocuteitp.wordpress.com/2024/11/03/digital-metamorphosis-transforming-van-goghs-starry-night-with-beverly-yip/), [Manipulating Starry Night](https://editor.p5js.org/electrocute/sketches/xOcFbqnlj)
+   * Yafira Martinez & Beverly Yip -- [Blog Post: Digital Metamorphosis: Transforming Van Gogh’s Starry Night](https://electrocuteitp.wordpress.com/2024/11/03/digital-metamorphosis-transforming-van-goghs-starry-night-with-beverly-yip/), [Sketch: Manipulating Starry Night](https://editor.p5js.org/electrocute/sketches/xOcFbqnlj)
 
 ***
 
