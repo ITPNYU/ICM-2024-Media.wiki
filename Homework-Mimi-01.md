@@ -31,9 +31,9 @@
    * [More sound stuff](https://github.com/ITPNYU/ICM-2024-Media/blob/master/weeks/03_sound.md)
 
 #### Homework Links
-   * Yafira Martinez & Beverly Yip -- [Blog Post: Digital Metamorphosis: Transforming Van Gogh’s Starry Night](https://electrocuteitp.wordpress.com/2024/11/03/digital-metamorphosis-transforming-van-goghs-starry-night-with-beverly-yip/), [Sketch: Manipulating Starry Night](https://editor.p5js.org/electrocute/sketches/xOcFbqnlj)
+   * Yafira Martinez & Beverly Yip -- [Blog Post: Digital Metamorphosis: Transforming Van Gogh’s Starry Night](https://electrocuteitp.wordpress.com/2024/11/03/digital-metamorphosis-transforming-van-goghs-starry-night-with-beverly-yip/), [Sketch: Manipulating Starry Night](https://editor.p5js.org/electrocute/sketches/xOcFbqnlj) | [Fullscreen](https://editor.p5js.org/icm4.0/full/QhaSfqTDZ)
 
- * Alanna Okun & Ranjani Ramakrishnan -- [Blog Post Week #9](https://alannaokun.notion.site/Computational-Media-2c74029cbcd349adab31d43b41b7e529?p=130e331480c080b79a9bf1bb708f7a32&pm=c), [Sketch Week #9](https://editor.p5js.org/alannabean/full/rs1kv27Jv)
+ * Alanna Okun & Ranjani Ramakrishnan -- [Blog Post Week #9](https://alannaokun.notion.site/Computational-Media-2c74029cbcd349adab31d43b41b7e529?p=130e331480c080b79a9bf1bb708f7a32&pm=c), [Sketch Week #9](https://editor.p5js.org/alannabean/sketches/rs1kv27Jv) | [FullScreen](https://editor.p5js.org/alannabean/full/rs1kv27Jv)
 
 ***
 
