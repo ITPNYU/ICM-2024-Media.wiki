@@ -33,6 +33,8 @@
 #### Homework Links
    * Yafira Martinez & Beverly Yip -- [Blog Post: Digital Metamorphosis: Transforming Van Gogh’s Starry Night](https://electrocuteitp.wordpress.com/2024/11/03/digital-metamorphosis-transforming-van-goghs-starry-night-with-beverly-yip/), [Sketch: Manipulating Starry Night](https://editor.p5js.org/electrocute/sketches/xOcFbqnlj)
 
+ * Alanna Okun & Ranjani Ramakrishnan -- [Blog Post Week #9](https://alannaokun.notion.site/Computational-Media-2c74029cbcd349adab31d43b41b7e529?p=130e331480c080b79a9bf1bb708f7a32&pm=c), [Sketch Week #9](https://editor.p5js.org/alannabean/sketches/rs1kv27Jv)
+
 ***
 
 # Week 8
