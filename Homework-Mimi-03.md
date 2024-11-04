@@ -30,7 +30,7 @@
 
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code)
-   * Haoren & Fatma -- [Water Ripple](https://editor.p5js.org/fatma-hashimi/full/0c427htPd)
+   * Haoren & Fatma -- [Fatma's Blog](https://fatma-alhashimi.notion.site/WEEK-9-134f33b2174d80f9919ed73100b27962?pvs=4), [Water Ripple](https://editor.p5js.org/fatma-hashimi/full/0c427htPd)
 
 ***
 
