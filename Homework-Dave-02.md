@@ -51,7 +51,7 @@ ICM Code 2024 Homework and Class Review - David Stein
    * [More sound stuff](https://github.com/ITPNYU/ICM-2024-Media/blob/master/weeks/03_sound.md)
 
 #### Homework Links
-   * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code)
+   * Your Name -- [week9](https://docblog-olee.glitch.me/icm/week9/), [PIXELSproject 2.0](https://editor.p5js.org/oliviaemlee/sketches/hzMPd6IpS)
 
 ***
 
