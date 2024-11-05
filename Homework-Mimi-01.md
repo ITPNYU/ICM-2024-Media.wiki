@@ -35,6 +35,8 @@
 
  * Alanna Okun & Ranjani Ramakrishnan -- [Blog Post Week #9](https://alannaokun.notion.site/Computational-Media-2c74029cbcd349adab31d43b41b7e529?p=130e331480c080b79a9bf1bb708f7a32&pm=c), [Sketch Week #9](https://editor.p5js.org/alannabean/sketches/rs1kv27Jv) | [Fullscreen](https://editor.p5js.org/alannabean/full/rs1kv27Jv)
 
+ * Amelia Yang & Will Xuan -- [Blog Post : Digital Silkscreen](), [Sketch(CMYK)](), [Sketch(RGB)](), [Fullscreen]()
+
 ***
 
 # Week 8
