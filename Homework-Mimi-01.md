@@ -37,6 +37,8 @@
 
  * Amelia Yang & Will Xuan -- [Blog Post : Digital Silkscreen](), [Sketch(CMYK)](https://editor.p5js.org/Amelia_Yang/sketches/R2Zn6_Upb), [Sketch(RGB)](https://editor.p5js.org/Amelia_Yang/sketches/gDwj_Zn9Y), [Fullscreen(CMYK)](https://editor.p5js.org/Amelia_Yang/full/R2Zn6_Upb), [Fullscreen(RGB)](https://editor.p5js.org/Amelia_Yang/full/gDwj_Zn9Y)
 
+* Chris Toh & Nasif Rincón Romaite --  [Sketch (Editor)](https://editor.p5js.org/nasif-co/sketches/Ydm6t91LL), [Sketch (Fullscreen)](https://editor.p5js.org/nasif-co/full/Ydm6t91LL)
+
 ***
 
 # Week 8
