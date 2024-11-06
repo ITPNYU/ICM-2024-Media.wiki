@@ -45,6 +45,8 @@
 
 * DJ & MJ -- [Blog Post](https://fl4me.notion.site/Week-9-Assn-1365f3e6c8b88026ae28e1674edf00ea), [Project_1](https://editor.p5js.org/fl4me.boi/full/ePgHVKw4Y), [Project_2](https://editor.p5js.org/fl4me.boi/full/ePgHVKw4Y), [Project_3](https://editor.p5js.org/fl4me.boi/full/Vqc80nAGo)
 
+* Jinnie Shim -- [ICM Assignment 08-09](https://berry-forest-8c7.notion.site/ICM-Assignment-08-09-132e8d2bab5d807fa75ed07fa1181009?pvs=4), [symbiosiS](https://editor.p5js.org/jinnie75/full/se6o_VctQ)
+
 ***
 
 # Week 8
