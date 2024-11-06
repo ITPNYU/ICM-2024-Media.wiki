@@ -41,6 +41,7 @@
 
 * JiYou Park & Marven Ma -- [Marv blog](https://www.notion.so/marvenma/Group-blog-135ffbdcf8ce807da316e5d8b5223743), [JiYou blog](https://blog.jiyou-park.works/2024/11/06/intro-to-comp-media-media-pixel-manipulation/),[Emoemoemoji](https://editor.p5js.org/MarvenMa/sketches/lEwZVsrpE), [Emoooooji](https://editor.p5js.org/MarvenMa/sketches/SypO1dZpQ), [Fullscreen(Emoemoemoji)](https://editor.p5js.org/jp7469/full/1Jzr1TZN4)
 
+* Ping Lin & Luna Park & Audrey Oh -- [Group Blog Post ](https://www.notion.so/Pixel-Level-135ba5a31b168046a74dc77b63a43c6d?pvs=4), [Sketch ](https://editor.p5js.org/AudreyDahyungOh/full/BRucxq-LV)
 
 ***
 
