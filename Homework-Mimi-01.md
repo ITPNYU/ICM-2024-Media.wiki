@@ -39,6 +39,9 @@
 
 * Chris Toh & Nasif Rincón Romaite -- [Nasif's Blog Post](https://itp.nasif.co/classes/icm-media/), [Chris's Blog Post](https://cautious-pine-5c5.notion.site/ICM-Week-8-9-Pixels-136641f8a5e680c69aa3da393965b9a4?pvs=4), [Sketch (Editor)](https://editor.p5js.org/nasif-co/sketches/Ydm6t91LL), [Sketch (Fullscreen)](https://editor.p5js.org/nasif-co/full/Ydm6t91LL)
 
+* JiYou Park & Marven Ma -- [Blog Post 1](), [Emoemoemoji](https://editor.p5js.org/jp7469/sketches/1Jzr1TZN4), [Emoooooji](https://editor.p5js.org/MarvenMa/sketches/SypO1dZpQ), [Fullscreen(Emoemoemoji)](), [Fullscreen(Emoooooji)]()
+
+
 ***
 
 # Week 8
