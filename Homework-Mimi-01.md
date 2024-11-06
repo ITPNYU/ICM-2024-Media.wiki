@@ -35,7 +35,7 @@
 
  * Alanna Okun & Ranjani Ramakrishnan -- [Blog Post Week #9](https://alannaokun.notion.site/Computational-Media-2c74029cbcd349adab31d43b41b7e529?p=130e331480c080b79a9bf1bb708f7a32&pm=c), [Sketch Week #9](https://editor.p5js.org/alannabean/sketches/rs1kv27Jv) | [Fullscreen](https://editor.p5js.org/alannabean/full/rs1kv27Jv)
 
- * Amelia Yang & Will Xuan -- [Blog Post : Digital Silkscreen](), [Sketch(CMYK)](https://editor.p5js.org/Amelia_Yang/sketches/R2Zn6_Upb), [Sketch(RGB)](https://editor.p5js.org/Amelia_Yang/sketches/gDwj_Zn9Y), [Fullscreen(CMYK)](https://editor.p5js.org/Amelia_Yang/full/R2Zn6_Upb), [Fullscreen(RGB)](https://editor.p5js.org/Amelia_Yang/full/gDwj_Zn9Y)
+ * Amelia Yang & Will Xuan -- [Blog Post 1](https://060047.cargo.site/week9icm), [Blog Post 2](https://amelia-itp.cargo.site/icm-08,09),  [Sketch(CMYK)](https://editor.p5js.org/Amelia_Yang/sketches/R2Zn6_Upb), [Sketch(RGB)](https://editor.p5js.org/Amelia_Yang/sketches/gDwj_Zn9Y), [Fullscreen(CMYK)](https://editor.p5js.org/Amelia_Yang/full/R2Zn6_Upb), [Fullscreen(RGB)](https://editor.p5js.org/Amelia_Yang/full/gDwj_Zn9Y)
 
 * Chris Toh & Nasif Rincón Romaite -- [Blog Post](https://itp.nasif.co/classes/icm-media/) [Sketch (Editor)](https://editor.p5js.org/nasif-co/sketches/Ydm6t91LL), [Sketch (Fullscreen)](https://editor.p5js.org/nasif-co/full/Ydm6t91LL)
 
