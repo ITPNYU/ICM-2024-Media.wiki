@@ -43,7 +43,7 @@
 
 * Ping Lin & Luna Park & Audrey Oh -- [Group Blog Post ](https://www.notion.so/Pixel-Level-135ba5a31b168046a74dc77b63a43c6d?pvs=4), [Sketch ](https://editor.p5js.org/AudreyDahyungOh/sketches/BRucxq-LV), [Full Screen ](https://editor.p5js.org/AudreyDahyungOh/full/BRucxq-LV)
 
-* DJ & MJ -- [Blog Post](https://fl4me.notion.site/Week-9-Assn-1365f3e6c8b88026ae28e1674edf00ea), [Project_1](https://editor.p5js.org/fl4me.boi/full/ePgHVKw4Y), [Project_2](https://editor.p5js.org/fl4me.boi/full/ePgHVKw4Y)
+* DJ & MJ -- [Blog Post](https://fl4me.notion.site/Week-9-Assn-1365f3e6c8b88026ae28e1674edf00ea), [Project_1](https://editor.p5js.org/fl4me.boi/full/ePgHVKw4Y), [Project_2](https://editor.p5js.org/fl4me.boi/full/ePgHVKw4Y), [Project_3](https://editor.p5js.org/fl4me.boi/full/Vqc80nAGo)
 
 ***
 
