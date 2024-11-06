@@ -33,7 +33,7 @@
    * Haoren & Fatma -- [Fatma's Blog](https://fatma-alhashimi.notion.site/WEEK-9-134f33b2174d80f9919ed73100b27962?pvs=4), [Wash Off](https://editor.p5js.org/hz2315/full/JndoqWpaR)
    * Prisha & Devan -- [let's sparkle](https://editor.p5js.org/pj852/full/3ytsoCiK3)
    * Sana & Amanda -- [Find Multitudes!!!](https://editor.p5js.org/saalimoo/full/Pzxc2K0jM), [Sana blog](https://saalimohamed17.wixsite.com/portfolio/post/ispy-a-change-in-code)
-   * Taigen & Mark -- [Blog](), [Kelp Kelp Kelp](https://editor.p5js.org/Taigen2457/full/2zcsU32q2)
+   * Taigen & Mark -- [Blog](https://slash-emu-5ca.notion.site/Week-9-Exploring-kelp-inspired-visuals-136154fb8e57809697c3ecdca1807784), [Kelp Kelp Kelp](https://editor.p5js.org/Taigen2457/full/2zcsU32q2)
 
 ***
 
