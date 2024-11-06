@@ -39,7 +39,7 @@
 
 * Chris Toh & Nasif Rincón Romaite -- [Nasif's Blog Post](https://itp.nasif.co/classes/icm-media/), [Chris's Blog Post](https://cautious-pine-5c5.notion.site/ICM-Week-8-9-Pixels-136641f8a5e680c69aa3da393965b9a4?pvs=4), [Sketch (Editor)](https://editor.p5js.org/nasif-co/sketches/Ydm6t91LL), [Sketch (Fullscreen)](https://editor.p5js.org/nasif-co/full/Ydm6t91LL)
 
-* JiYou Park & Marven Ma -- [Marv blog](https://www.notion.so/marvenma/Group-blog-135ffbdcf8ce807da316e5d8b5223743), [JiYou blog](https://blog.jiyou-park.works/2024/11/06/intro-to-comp-media-media-pixel-manipulation/),[Emoemoemoji](https://editor.p5js.org/jp7469/sketches/1Jzr1TZN4), [Emoooooji](https://editor.p5js.org/MarvenMa/sketches/SypO1dZpQ), [Fullscreen(Emoemoemoji)](), [Fullscreen(Emoooooji)]()
+* JiYou Park & Marven Ma -- [Marv blog](https://www.notion.so/marvenma/Group-blog-135ffbdcf8ce807da316e5d8b5223743), [JiYou blog](https://blog.jiyou-park.works/2024/11/06/intro-to-comp-media-media-pixel-manipulation/),[Emoemoemoji](hhttps://editor.p5js.org/MarvenMa/sketches/lEwZVsrpE), [Emoooooji](https://editor.p5js.org/MarvenMa/sketches/SypO1dZpQ), [Fullscreen(Emoemoemoji)](https://editor.p5js.org/jp7469/full/1Jzr1TZN4)
 
 
 ***
