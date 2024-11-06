@@ -12,7 +12,7 @@
 
 * DO:
    - [Complete this worksheet](https://docs.google.com/document/d/1k30jWaNGfGrrdHwIhkEXBjkWGjPliV5-/edit?usp=sharing&ouid=109387785994057335338&rtpof=true&sd=true).
-   - [Train your ears](https://editor.p5js.org/icm4.0/sketches/ugARgFTL7) - Follow the directions at the top of the sketch. Save an image of your best attempt and [upload it here](https://drive.google.com/drive/folders/13A60BzsDHl6s5_ZwlEETZfzOTc7DYKZM?usp=sharing).
+   - [Train your ears](https://editor.p5js.org/icm4.0/sketches/ugARgFTL7) - Follow the directions at the top of the sketch. Save an image of your best attempt and [upload it here](https://drive.google.com/drive/folders/13A60BzsDHl6s5_ZwlEETZfzOTc7DYKZM?usp=sharing). If you're unfamiliar with the scale, listen to Do-A-Deer to prime your brain.
 
 * READ AND WATCH:
    * [Watch: Notes and Neurons: In Search of the Common Chorus](https://www.youtube.com/watch?v=S0kCUss0g9Q&t=0s)
