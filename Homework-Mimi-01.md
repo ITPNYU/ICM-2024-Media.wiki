@@ -37,7 +37,7 @@
 
  * Amelia Yang & Will Xuan -- [Blog Post 1](https://060047.cargo.site/week9icm), [Blog Post 2](https://amelia-itp.cargo.site/icm-08,09),  [Sketch(CMYK)](https://editor.p5js.org/Amelia_Yang/sketches/R2Zn6_Upb), [Sketch(RGB)](https://editor.p5js.org/Amelia_Yang/sketches/gDwj_Zn9Y), [Fullscreen(CMYK)](https://editor.p5js.org/Amelia_Yang/full/R2Zn6_Upb), [Fullscreen(RGB)](https://editor.p5js.org/Amelia_Yang/full/gDwj_Zn9Y)
 
-* Chris Toh & Nasif Rincón Romaite -- [Blog Post](https://itp.nasif.co/classes/icm-media/) [Sketch (Editor)](https://editor.p5js.org/nasif-co/sketches/Ydm6t91LL), [Sketch (Fullscreen)](https://editor.p5js.org/nasif-co/full/Ydm6t91LL)
+* Chris Toh & Nasif Rincón Romaite -- [Nasif's Blog Post](https://itp.nasif.co/classes/icm-media/), [Chris's Blog Post](https://cautious-pine-5c5.notion.site/ICM-Week-8-9-Pixels-136641f8a5e680c69aa3da393965b9a4?pvs=4], [Sketch (Editor)](https://editor.p5js.org/nasif-co/sketches/Ydm6t91LL), [Sketch (Fullscreen)](https://editor.p5js.org/nasif-co/full/Ydm6t91LL)
 
 ***
 
