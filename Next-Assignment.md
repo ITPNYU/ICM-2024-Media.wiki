@@ -65,7 +65,7 @@
    * [More sound stuff](https://github.com/ITPNYU/ICM-2024-Media/blob/master/weeks/03_sound.md)
 
 #### Homework Links
-   * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code)
+   * Jinnie Shim -- [ICM Assignment 08-09](https://berry-forest-8c7.notion.site/ICM-Assignment-08-09-132e8d2bab5d807fa75ed07fa1181009?pvs=4), [symbiosiS](https://editor.p5js.org/jinnie75/full/se6o_VctQ)
 
 ***
 
