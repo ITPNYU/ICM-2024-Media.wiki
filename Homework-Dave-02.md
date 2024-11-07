@@ -97,7 +97,7 @@ ICM Code 2024 Homework and Class Review - David Stein
    * Junqi Zhang, [Week9 blog](https://fuzzy-mask-71e.notion.site/Intro-to-Comp-Media-6fc8064ff5674186967266ebe722e216?pvs=4), [Week9 pixel](https://editor.p5js.org/JaceyLynn/sketches/WdjvnaFNZ)
    * Sky & Jenn , [Week9 pixel](https://editor.p5js.org/Sky-Seo/sketches/OzccVSSpJ)
    * Rajeshwari -  [Week 9 ASSIGNMENT](https://editor.p5js.org/RajKotwal/sketches/8HGhoX8dT), [WEEK 9 BLOG](https://www.notion.so/WEEK-9-13656ea68e8580c19395d1a836ef9cc3)
-   *Yao Zhang & Laurel Fang - https://rose-sandalwood-9a8.notion.site/Creating-Wavy-Blurring-Effect-with-Pixels-Yao-Laurel-130c4e89814780fa92cae306408a9910?pvs=4 
+   * Yao Zhang & Laurel Fang - [Process](https://rose-sandalwood-9a8.notion.site/Creating-Wavy-Blurring-Effect-with-Pixels-Yao-Laurel-130c4e89814780fa92cae306408a9910?pvs=4 ) [Code](https://editor.p5js.org/yaoooo11/sketches/2cSlkRWfvC)
 
 
 ***
