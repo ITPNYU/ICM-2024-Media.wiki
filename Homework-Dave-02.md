@@ -14,6 +14,7 @@ The following is an overview of how we will be spending class time over the next
 ICM Code 2024 Homework and Class Review - David Stein
 
 ## Week 10
+* [Notes from Class](https://colonelpanix.notion.site/ICM-Code-Week-10-Sound-Module-Review-p5Sound-1371fa2e49d980fd9b74f284c0356062)
 * ADDITIONAL RESOURCES FROM CLASS:
    - [Sound Part 1](https://github.com/ITPNYU/ICM-2023-Media/blob/master/weeks/03_sound.md)
    - [DO RE MI FA SOL LA TI DO: Scale Ratios](https://docs.google.com/spreadsheets/d/1uX-SM9GPBZFAGpAV5AId7f66OlZipWzIfmG-ubiqdWc/edit?usp=sharing)
