@@ -32,7 +32,7 @@
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code)
    * Haoren & Fatma -- [Fatma's Blog](https://fatma-alhashimi.notion.site/WEEK-9-134f33b2174d80f9919ed73100b27962?pvs=4), [Haoren's Blog](https://neroah.notion.site/Pixels-Assignment-Wash-Off-136f45f512718038806eef4287fa16a1?pvs=4), [Wash Off](https://editor.p5js.org/hz2315/full/JndoqWpaR)
    * Prisha & Devan -- [Devan's blog - hsbrgbroygbiv (week 9)](https://devankws.notion.site/hsbrgbroygbiv-week-9-1309b2008339805f9323cbc204e9f74a), [let's sparkle](https://editor.p5js.org/pj852/full/3ytsoCiK3)
-   * Sana & Amanda -- [Find Multitudes!!!](https://editor.p5js.org/saalimoo/full/Pzxc2K0jM), [Sana blog](https://saalimohamed17.wixsite.com/portfolio/post/ispy-a-change-in-code)
+   * Sana & Amanda -- [Find Multitudes!!!](https://editor.p5js.org/saalimoo/full/Pzxc2K0jM), [Sana blog](https://saalimohamed17.wixsite.com/portfolio/post/ispy-a-change-in-code), [Amanda's blog](https://persistent-verbena-276.notion.site/Find-multitudes-pair-project-with-Sana-134921b65a51808d9467de8793527ffd?pvs=73)
    * Taigen & Mark -- [Blog](https://slash-emu-5ca.notion.site/Week-9-Exploring-kelp-inspired-visuals-136154fb8e57809697c3ecdca1807784), [Kelp Kelp Kelp](https://editor.p5js.org/mc5859/full/hKXW0ddR9)
 * Fabri + Ender -- [explorable](https://enderversing.github.io/icmpixels/), [sketch](https://editor.p5js.org/johanliebert/sketches/pKGzx7fEp)
 
