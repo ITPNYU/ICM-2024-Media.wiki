@@ -192,7 +192,13 @@ All assignments are **due the night before class**
     <!-- - [Sketches from video tutorial](https://editor.p5js.org/jht1493/collections/xgLMHI3T8) -->
     <!-- jht1493/collections access failing from jht9629.edu account -->
     <!-- must access from jht1493 -->
-  <!-- https://editor.p5js.org/jht1493/sketches search for 17. -->
+- [my sound setches - search for 17.](https://editor.p5js.org/jht1493/sketches)
+  - [17.8: Microphone Input FFT](https://editor.p5js.org/jht1493/sketches/oPtA9wxPL)
+  - [17.1_playMode ui](https://editor.p5js.org/jht1493/sketches/_LdMqTjgu)
+  - [17.11_FFT ui](https://editor.p5js.org/jht1493/sketches/qc-h1wL27)
+  - [17.1_playMode ui edit visual](https://editor.p5js.org/jht1493/sketches/BnkIJwE5R)
+  - [17.0 keyPressed notes 1QAZ](https://editor.p5js.org/jht1493/sketches/k4vWzBgN9)
+  - [17.0 keyPressed 1QAZ FFT](https://editor.p5js.org/jht1493/sketches/S47diDJcd)
 
 **Other Resources**
 
