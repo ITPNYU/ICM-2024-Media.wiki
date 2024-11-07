@@ -53,6 +53,7 @@ ICM Code 2024 Homework and Class Review - David Stein
 #### Homework Links
    * Olivia Lee (& MC) -- [week9](https://docblog-olee.glitch.me/icm/week9/), [PIXELSproject 2.0](https://editor.p5js.org/oliviaemlee/sketches/hzMPd6IpS)
    * tina yu, [pixel project blog](https://tinayuitp.notion.site/pixel-project-12ea418032fc80b5afd7f81f0a483d16?pvs=4),[pixel project code](https://editor.p5js.org/tinaaayu/sketches/IgdIhWrgi)
+   * Keyi Ding, [pixel project blog](https://www.notion.so/Week09-1376b79f53a0806598d3cb55c609402c), [pixel full screen](https://editor.p5js.org/kd3262/full/benDKyCSZ), [pixel sketch](https://editor.p5js.org/kd3262/sketches/benDKyCSZ)
 
 ***
 
