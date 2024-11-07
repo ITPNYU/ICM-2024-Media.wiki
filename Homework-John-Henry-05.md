@@ -8,11 +8,11 @@ ICM Section 05 • Thursdays 12:10PM - 2:40PM EST in Room 407
 
 - [Week 8 Images](#week-8-images)
 - [Week 9 Video](#week-9-video)
-  <!-- - [Week 10 Sound Analysis](#week-10-sound-analysis) -->
-  <!-- - [Week 11 Sound Synthesis](#week-11-sound-synthesis) -->
-  <!-- - [Week 12 Text Data](#week-12-text-data) -->
-  <!-- - [Week 13 prototype presentation](#week-13-prototype-presentation) -->
-  <!-- - [Week 14 Final Project Presentation](#week-14-final-project-presentation) -->
+- [Week 10 Sound Analysis](#week-10-sound-analysis)
+    <!-- - [Week 11 Sound Synthesis](#week-11-sound-synthesis) -->
+    <!-- - [Week 12 Text Data](#week-12-text-data) -->
+    <!-- - [Week 13 prototype presentation](#week-13-prototype-presentation) -->
+    <!-- - [Week 14 Final Project Presentation](#week-14-final-project-presentation) -->
 
 ##
 
@@ -175,3 +175,49 @@ All assignments are **due the night before class**
 - Submit your assignment on [our homework form](https://forms.gle/hKcFygpJhZ2boUR5A).
 
 ---
+
+## Week 10 Sound Analysis
+
+### [Week 10 Slides](https://docs.google.com/presentation/d/1dqXRFrNoR1tdgUb6qw-SQjQR110j_SnSSY40DmdrmW4/edit#slide=id.p)
+
+### Resources
+
+- [thecodingtrain.com sound](https://thecodingtrain.com/tracks/sound/sound/1-loading-and-playing)
+
+  - new home for youtube tutorials
+  - view without ads and other youtube distractions
+  - link to the p5 sketches on the same page
+
+- [Week 10 Sound: Analysis - syllabus resources](https://github.com/ITPNYU/ICM-2024-Media/blob/master/weeks/03_sound.md)
+    <!-- - [Sketches from video tutorial](https://editor.p5js.org/jht1493/collections/xgLMHI3T8) -->
+    <!-- jht1493/collections access failing from jht9629.edu account -->
+    <!-- must access from jht1493 -->
+  <!-- https://editor.p5js.org/jht1493/sketches search for 17. -->
+
+**Other Resources**
+
+from Ellen
+
+- [What Does Sound Look Like?](https://www.npr.org/2014/04/09/300563606/what-does-sound-look-like) | [1.1 What is Sound?](http://musicandcomputersbook.com/chapter1/01_01.php) | [1.2 Amplitude](http://musicandcomputersbook.com/chapter1/01_02.php) | [1.3 Frequency, Pitch and Intervals](http://musicandcomputersbook.com/chapter1/01_03.php)
+- [But what is the Fourier Transform? A visual introduction](https://www.youtube.com/watch?v=spUNpyF58BY) by 3Blue1Brown
+- Supported media type and formats: [MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/Media/Formats/Containers)
+  - [container_selection_advice](https://developer.mozilla.org/en-US/docs/Web/Media/Formats/Containers#container_selection_advice)
+- p5 demos:
+  - p5.SoundFile [Basics](https://editor.p5js.org/enickles/sketches/jMBLDvqDe) | [Multiple Sound Files](https://editor.p5js.org/enickles/sketches/G9U9Q31ZT)
+  - p5.AudioIn Mic [Mic](https://editor.p5js.org/enickles/sketches/TxKfkmnEI)
+  - p5.Amplitude [Sound Files + Mic](https://editor.p5js.org/enickles/sketches/OH4HePoL0)
+  - p5.FFT [Waveform](https://editor.p5js.org/enickles/sketches/FQoj-VOt8) | [Analyze](https://editor.p5js.org/enickles/sketches/kI2Md3b8e)
+- Media sources (credit the creators): [Orchestral Sample Library](http://virtualplaying.com/virtual-playing-orchestra/) | [Another Orchestral Sample Library](https://github.com/sgossner/VSCO-2-CE) | [Free Music Archive](https://freemusicarchive.org/) | [Freesound](https://freesound.org/) | [BBC Sound Effects](http://bbcsfx.acropolis.org.uk/) | [Sound of Picture](https://www.soundofpicture.com/) | Routing computer sound with [Blackhole](https://github.com/ExistentialAudio/BlackHole) | Record or generate your own!
+- Tools: [Audacity](https://www.audacityteam.org/) for audio editing | [media.io](https://www.media.io/) for converting media files
+- Possible inspiration: [Visualizing Music with p5.js](https://therewasaguy.github.io/p5-music-viz/) | [Patatap](https://patatap.com/) | [Typatone](https://typatone.com/) | [Singing Swan Tutorial](https://bytesizecoding.com/f/singing-swan-tutorial-using-p5js-bezier-curve-and-sound?blogcategory=p5.js) | [Chrome Music Lab](https://musiclab.chromeexperiments.com/Experiments) | [Bloom: 10 Worlds app](https://www.youtube.com/watch?v=rGAUQmfV6w4)
+
+### Assignment due the night before our next class:
+
+- CREATE/EXPLORE •
+
+  - Consult the Sound: Analysis - syllabus resources
+  - Two week project: Create an audio experience using the sound library. Create a blog post documenting your work. For next week be prepared to show and discuss your progress.
+
+- Submit your assignment on [our homework form](https://forms.gle/hKcFygpJhZ2boUR5A).
+
+--
