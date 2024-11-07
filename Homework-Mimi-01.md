@@ -2,6 +2,7 @@
 
 ## Week 10
 * RESOURCES FROM CLASS:
+   - [Archived Sound Reference](https://archive.p5js.org/reference/#/libraries/p5.sound)
    - [Sound Part 1](https://github.com/ITPNYU/ICM-2023-Media/blob/master/weeks/03_sound.md)
    - [p5.SoundFile](https://editor.p5js.org/icm4.0/sketches/8WJe40eTh) | [Drum Samples](https://drive.google.com/drive/folders/1xghw9wsan1Y34abpcWidpj1P7y1GP6wS?usp=sharing)
    - [Mic p5.FFT()](https://editor.p5js.org/icm4.0/sketches/Xs5E9gPoG)
