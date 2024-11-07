@@ -35,7 +35,8 @@
    * Sana & Amanda -- [Find Multitudes!!!](https://editor.p5js.org/saalimoo/full/Pzxc2K0jM), [Sana blog](https://saalimohamed17.wixsite.com/portfolio/post/ispy-a-change-in-code)
    * Taigen & Mark -- [Blog](https://slash-emu-5ca.notion.site/Week-9-Exploring-kelp-inspired-visuals-136154fb8e57809697c3ecdca1807784), [Kelp Kelp Kelp](https://editor.p5js.org/Taigen2457/full/2zcsU32q2)
 * Fabri + Ender -- [explorable](https://enderversing.github.io/icmpixels/), [sketch](https://editor.p5js.org/johanliebert/sketches/pKGzx7fEp)
-*Noah + Queenie -- [Blog](https://noahdorazio.notion.site/Color-Illusion-Pixel-Project-1371cea3fe128011999ee3134bf129be?pvs=4) [Queenie & Noah Switch Places Wow](https://editor.p5js.org/nbdorazio/sketches/dyG0OkUUL)  
+
+ *Noah + Queenie -- [Blog](https://noahdorazio.notion.site/Color-Illusion-Pixel-Project-1371cea3fe128011999ee3134bf129be?pvs=4) [Queenie & Noah Switch Places Wow](https://editor.p5js.org/nbdorazio/sketches/dyG0OkUUL)  
 
 ***
 
