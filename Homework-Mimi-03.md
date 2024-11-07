@@ -1,3 +1,33 @@
+## Week 10
+* RESOURCES FROM CLASS:
+   - [Archived Sound Reference](https://archive.p5js.org/reference/#/libraries/p5.sound)
+   - [Sound Part 1](https://github.com/ITPNYU/ICM-2024-Media/blob/master/weeks/03_sound.md)
+   - [p5.SoundFile](https://editor.p5js.org/icm4.0/sketches/8WJe40eTh) | [Drum Samples](https://drive.google.com/drive/folders/1xghw9wsan1Y34abpcWidpj1P7y1GP6wS?usp=sharing)
+   - [Mic p5.FFT()](https://editor.p5js.org/icm4.0/sketches/Xs5E9gPoG)
+   - [Interactive p5.Oscillator() - Hearing Test](https://editor.p5js.org/icm4.0/sketches/cc1d9pqXA)
+   - Video / Listening Examples
+      - [Do-A-Deer](https://www.youtube.com/watch?v=drnBMAEA3AM)
+
+* DO:
+   - [Complete this worksheet](https://docs.google.com/document/d/1swzT_EwKUYo0RzUxPXd48jPvmAK6mdqp/edit?usp=sharing&ouid=109387785994057335338&rtpof=true&sd=true).
+   - [Train your ears](https://editor.p5js.org/icm4.0/sketches/ugARgFTL7) - Follow the directions at the top of the sketch. Save an image of your best attempt and [upload it here](https://drive.google.com/drive/folders/1HwWu9Z1nNXRzVPpB_ZyjygbLdeYtHqsp?usp=sharing). If you're unfamiliar with the scale, listen to [Do-A-Deer](https://www.youtube.com/watch?v=drnBMAEA3AM) to prime your brain.
+
+* READ AND WATCH:
+   * [Watch: Notes and Neurons: In Search of the Common Chorus](https://www.youtube.com/watch?v=S0kCUss0g9Q&t=0s)
+      * [Is music the same if you already know what to expect?](https://www.youtube.com/watch?v=S0kCUss0g9Q&t=1593s)
+      * [Pitch, rhythm and timbre.](https://www.youtube.com/watch?v=S0kCUss0g9Q&t=1940s)
+      * [Is rhythm different across cultures?](https://www.youtube.com/watch?v=S0kCUss0g9Q&t=2335s)
+      * [Comparing musical predictions across cultures](https://www.youtube.com/watch?v=S0kCUss0g9Q&t=2700s)
+      * [Bobby McFerrin demonstrates the power of the pentatonic](https://www.youtube.com/watch?v=S0kCUss0g9Q&t=3534s)
+      * [Is music apart of speech?](https://www.youtube.com/watch?v=S0kCUss0g9Q&t=3850s)
+   * Reflection: Come to class prepared to talk about: What are the parameters of music discussed in the Notes and Neurons panel? 
+   * Short videos and articles:
+      * [Why repeating words sound like music to your brain](https://www.theverge.com/2018/6/8/17443170/repeating-words-sound-to-song-auditory-illusion) - Focus on the last example: "But they sometimes behave so strangely."
+      * [Solfege Tutorial](https://www.jonbjorkmusic.com/tutorials) | [Video](https://www.youtube.com/watch?v=mEopSLv5oas)
+      * Introduction to the noise() function: [Tutorial](https://www.youtube.com/watch?v=Qf4dIN99e2w) | [Reference](https://p5js.org/reference/#/p5/noise)
+
+***
+
 # Week 9
 
 * RESOURCES FROM CLASS:
