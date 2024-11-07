@@ -37,6 +37,7 @@
 * Fabri + Ender -- [explorable](https://enderversing.github.io/icmpixels/), [sketch](https://editor.p5js.org/johanliebert/sketches/pKGzx7fEp)
 
  * Noah + Queenie -- [Blog](https://noahdorazio.notion.site/Color-Illusion-Pixel-Project-1371cea3fe128011999ee3134bf129be?pvs=4) [Queenie & Noah Switch Places Wow](https://editor.p5js.org/nbdorazio/sketches/dyG0OkUUL)  
+ * Chloe & B -- [Twinkling Starry Night](https://editor.p5js.org/ChloeYan/full/HQGVFlE-X)
 
 ***
 
