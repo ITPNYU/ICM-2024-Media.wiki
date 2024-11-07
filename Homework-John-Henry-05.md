@@ -189,9 +189,9 @@ All assignments are **due the night before class**
   - link to the p5 sketches on the same page
 
 - [Week 10 Sound: Analysis - syllabus resources](https://github.com/ITPNYU/ICM-2024-Media/blob/master/weeks/03_sound.md)
-    <!-- - [Sketches from video tutorial](https://editor.p5js.org/jht1493/collections/xgLMHI3T8) -->
+  - [Sketches from video tutorial](https://editor.p5js.org/jht1493/collections/xgLMHI3T8)
     <!-- jht1493/collections access failing from jht9629.edu account -->
-    <!-- must access from jht1493 -->
+    <!-- must access from jht1493 - 2024-11-07 16:13:31 fixed -->
 - [my sound setches - search for 17.](https://editor.p5js.org/jht1493/sketches)
   - [17.8: Microphone Input FFT](https://editor.p5js.org/jht1493/sketches/oPtA9wxPL)
   - [17.1_playMode ui](https://editor.p5js.org/jht1493/sketches/_LdMqTjgu)
