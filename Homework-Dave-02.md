@@ -94,7 +94,7 @@ ICM Code 2024 Homework and Class Review - David Stein
    * Siming Lu, [PixelSketch-fullscreen](https://editor.p5js.org/Siming2024/full/IrLdqc2ap),[PixelSketch-edit](https://editor.p5js.org/Siming2024/sketches/IrLdqc2ap),[Pixel Blog](https://siminglu.notion.site/13602d2708ba80dc9abce70f0d8ecec6?pvs=4)
    * Han Bao, [Week9 blog](https://hushed-wednesday-c70.notion.site/Week-9-1360cee77fe580689b86c78382041cef?pvs=4), [Week9 pixel](https://editor.p5js.org/HanBao/sketches/X6odeNAX0)
    * Luna Chen -- [week9 version 1](https://editor.p5js.org/LunaChen/sketches/MrYFQkgmB),[week9 version 2](https://editor.p5js.org/LunaChen/sketches/RihV4pEsJ),[week9 version3](https://editor.p5js.org/LunaChen/sketches/6bZuTvmKP),[documentation](https://lunachen-itp-nyu.notion.site/Week9-Pixel-13671a8a396f80b5915fe98c359b5832)
-   * Junqi Zhang, [Week9 blog](https://fuzzy-mask-71e.notion.site/Intro-to-Comp-Media-6fc8064ff5674186967266ebe722e216?pvs=4), [Week9 pixel](https://editor.p5js.org/JaceyLynn/sketches/WdjvnaFNZ)
+   * Junqi Zhang & Vivian Jia, [Week9 blog](https://fuzzy-mask-71e.notion.site/Intro-to-Comp-Media-6fc8064ff5674186967266ebe722e216?pvs=4), [Week9 pixel](https://editor.p5js.org/JaceyLynn/sketches/WdjvnaFNZ)
    * Sky & Jenn , [Week9 pixel](https://editor.p5js.org/Sky-Seo/sketches/OzccVSSpJ)
    * Rajeshwari -  [Week 9 ASSIGNMENT](https://editor.p5js.org/RajKotwal/sketches/8HGhoX8dT), [WEEK 9 BLOG](https://www.notion.so/WEEK-9-13656ea68e8580c19395d1a836ef9cc3)
    * Yao Zhang & Laurel Fang - [Process](https://rose-sandalwood-9a8.notion.site/Creating-Wavy-Blurring-Effect-with-Pixels-Yao-Laurel-130c4e89814780fa92cae306408a9910?pvs=4 ) [Code](https://editor.p5js.org/yaoooo11/sketches/2cSlkRWfvC)
