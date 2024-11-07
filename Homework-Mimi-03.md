@@ -38,7 +38,7 @@
 
  * Noah + Queenie -- [Blog](https://noahdorazio.notion.site/Color-Illusion-Pixel-Project-1371cea3fe128011999ee3134bf129be?pvs=4) [Queenie & Noah Switch Places Wow](https://editor.p5js.org/nbdorazio/sketches/dyG0OkUUL)  
  * Chloe & B -- [B's Blog](https://www.bethanylwu.com/nyu-itp/icm-week8-9), [Chloe's Blog](https://boundless-ixora-7a2.notion.site/Week-9-8541f7a6b3a94ddba456a6e3b69b7616?pvs=4), [Twinkling Starry Night](https://editor.p5js.org/ChloeYan/full/HQGVFlE-X)
-* Joe & Shane --
+* Joe & Shane -- [City texture](https://editor.p5js.org/yifandeng2002/full/G9zRNNgAW), [xueyu's blog](https://www.notion.so/xueyuli/WEEK-9-1328c08bfd9e805f96f3c863459800e6), 
 
 ***
 
