@@ -55,6 +55,7 @@ ICM Code 2024 Homework and Class Review - David Stein
    * tina yu, [pixel project blog](https://tinayuitp.notion.site/pixel-project-12ea418032fc80b5afd7f81f0a483d16?pvs=4),[pixel project code](https://editor.p5js.org/tinaaayu/sketches/IgdIhWrgi)
    * Keyi Ding, [pixel project blog](https://www.notion.so/Week09-1376b79f53a0806598d3cb55c609402c), [pixel full screen](https://editor.p5js.org/kd3262/full/benDKyCSZ), [pixel sketch](https://editor.p5js.org/kd3262/sketches/benDKyCSZ)
    * Siming Lu, [PixelSketch-fullscreen](https://editor.p5js.org/Siming2024/full/IrLdqc2ap),[PixelSketch-edit](https://editor.p5js.org/Siming2024/sketches/IrLdqc2ap),[Pixel Blog](https://siminglu.notion.site/13602d2708ba80dc9abce70f0d8ecec6?pvs=4)
+   * Han Bao, [Week9 blog](https://hushed-wednesday-c70.notion.site/Week-9-1360cee77fe580689b86c78382041cef?pvs=4), [Week9 pixel](https://editor.p5js.org/HanBao/sketches/X6odeNAX0)
 ***
 
 Week 8 - Oct 24
