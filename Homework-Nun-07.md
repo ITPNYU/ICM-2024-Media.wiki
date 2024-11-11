@@ -37,7 +37,7 @@
 - Jin & Billy: [ON VACATION](https://editor.p5js.org/oddie/full/UfPiqxacH)
 - Alyssa & Ian: [BLOG](https://alyssaitp.wordpress.com/2024/11/08/icm-week-9-pixels/), [PIXEL ME](https://editor.p5js.org/alyssakalbus/full/Hok8AUl7A)
 - Ray & Sammy, [Rammy](https://editor.p5js.org/RayRayRule/sketches/GQlkq8Jq1)
-- Yilin & Sofia, [Pixel Blog](https://vigorous-azimuth-27b.notion.site/pixel-sketch-13247fd14f4880b38b1cc86b0083686a?pvs=4),[Ghost Dance](https://editor.p5js.org/spss-ssps/full/Xk5sxuU8N)
+- Yilin & Sofia, [Pixel Blog](https://vigorous-azimuth-27b.notion.site/pixel-sketch-13247fd14f4880b38b1cc86b0083686a?pvs=4), [Ghost Dance](https://editor.p5js.org/spss-ssps/full/Xk5sxuU8N)
 
 ## Week 8: Images and Videos
 ### Resources from class:
