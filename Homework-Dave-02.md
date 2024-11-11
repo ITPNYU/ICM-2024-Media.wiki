@@ -27,8 +27,9 @@ ICM Code 2024 Homework and Class Review - David Stein
 
 
 * DO:
-   - [Complete this worksheet](https://docs.google.com/document/d/1k30jWaNGfGrrdHwIhkEXBjkWGjPliV5-/edit?usp=sharing&ouid=109387785994057335338&rtpof=true&sd=true).
-   - [Train your ears](https://editor.p5js.org/icm4.0/sketches/ugARgFTL7) - Follow the directions at the top of the sketch. Save an image of your best attempt and [upload it here](https://drive.google.com/drive/folders/1Bj3YR-3N0pdVw43Rxz9zStqzrL3GQ38N?usp=sharing).
+   - [Complete this worksheet](https://docs.google.com/document/d/1Zmd5XtAM0ixWpuUHHgyAGmbiu5ZQKZ1m/edit#heading=h.gjdgxs).
+   - [Train your ears](https://editor.p5js.org/icm4.0/sketches/ugARgFTL7) 
+- Follow the directions at the top of the sketch. Save an image of your best attempt and [upload it here](https://drive.google.com/drive/folders/1Bj3YR-3N0pdVw43Rxz9zStqzrL3GQ38N?usp=sharing).
    - Work in pairs. Due in 2 weeks. Create a 60s sound composition. No visuals. Just sound.
       - What parameters of sound are you working with? Texture, rhythm, melody, something else?
       - Prepare 2-5 words to describe the sound as it progresses over the 60s. 
