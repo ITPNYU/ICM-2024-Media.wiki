@@ -35,7 +35,7 @@
 ### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code)
 - Jin & Billy: [ON VACATION](https://editor.p5js.org/oddie/full/UfPiqxacH)
-- Alyssa & Ian: [PIXEL ME - BLOG](https://alyssaitp.wordpress.com/2024/11/08/icm-week-9-pixels/), [PIXEL ME](https://editor.p5js.org/alyssakalbus/full/Hok8AUl7A)
+- Alyssa & Ian: [BLOG](https://alyssaitp.wordpress.com/2024/11/08/icm-week-9-pixels/), [PIXEL ME](https://editor.p5js.org/alyssakalbus/full/Hok8AUl7A)
 
 
 ## Week 8: Images and Videos
