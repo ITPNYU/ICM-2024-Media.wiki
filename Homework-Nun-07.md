@@ -34,7 +34,7 @@
 
 ### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code)
-- Jin & Billy: [ON VACATION] (https://editor.p5js.org/oddie/sketches/UfPiqxacH)
+- Jin & Billy: [ON VACATION] (https://editor.p5js.org/oddie/full/UfPiqxacH)
 
 
 
