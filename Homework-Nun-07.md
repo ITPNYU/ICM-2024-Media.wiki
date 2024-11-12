@@ -35,6 +35,7 @@
 ### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code)
 - Jin & Billy: [ON VACATION](https://editor.p5js.org/oddie/full/UfPiqxacH)
+- Billy Blog: [Blog](https://billybil30itpday.notion.site/The-Week-9-13cedbdaee0280ec90d8f3e702095c7f?pvs=4)
 - Alyssa & Ian: [BLOG](https://alyssaitp.wordpress.com/2024/11/08/icm-week-9-pixels/), [PIXEL ME](https://editor.p5js.org/alyssakalbus/full/Hok8AUl7A)
 - Ray & Sammy, [Rammy](https://editor.p5js.org/RayRayRule/sketches/GQlkq8Jq1)
 - Yilin & Sofia, [Pixel Blog](https://vigorous-azimuth-27b.notion.site/pixel-sketch-13247fd14f4880b38b1cc86b0083686a?pvs=4), [Ghost Dance](https://editor.p5js.org/spss-ssps/full/Xk5sxuU8N)
