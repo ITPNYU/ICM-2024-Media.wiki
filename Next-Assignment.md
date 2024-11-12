@@ -86,6 +86,7 @@
 * DO:
    - Work in pairs. Due next week. Manipulate an image or video **at the pixel level***. No sound. The image should change over the course of the minute. What is revealed? What is lost? Use the properties of color to focus our attention. 
    - Demo your experience in class:
+      - If you use `noise()` or `random()`, use `noiseSeed(0)` and `randomSeed(0)` so you generate the same series of numbers each time you run the sketch.
       - If the change happens through user interaction, plan out the interaction ahead of time so the change is both intentional and repeatable. We will experience each project 2x.
       - Use the p5 editor's _**fullscreen**_ link to show your project fullscreen. You can access it through the File >> Share menu.
       - Use `createCanvas(windowWidth, windowHeight);`
