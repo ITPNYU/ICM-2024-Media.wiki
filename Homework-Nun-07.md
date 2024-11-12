@@ -69,7 +69,7 @@
 - Ray & Sammy, [Rammy](https://editor.p5js.org/RayRayRule/sketches/GQlkq8Jq1)
 - Yilin & Sofia, [Pixel Blog](https://vigorous-azimuth-27b.notion.site/pixel-sketch-13247fd14f4880b38b1cc86b0083686a?pvs=4), [Ghost Dance](https://editor.p5js.org/spss-ssps/full/Xk5sxuU8N), [Ghost Dance, not laggy](https://editor.p5js.org/spss-ssps/full/b8KLXyQuM)
 - Rachel [Blog](https://handy-raja-adf.notion.site/Week-10-4e563486346d40108cb599856fcfd793?pvs=4), [POSTE](https://editor.p5js.org/rachelshin.works/full/JAyPaDrL6), [Banknote](https://editor.p5js.org/rachelshin.works/full/TcdK6Rl3B)
-- Julia + Julia [Melt](https://editor.p5js.org/jmy-k/sketches/kXuW831Q9)
+- Julia + Julia [Melt](https://editor.p5js.org/jmy-k/sketches/kXuW831Q9), [BLOG](https://jmy-k.notion.site/Week-9-Pixels-138bda527a508060971dd841e59eaf24?pvs=4)
 
 ## Week 8: Images and Videos
 ### Resources from class:
