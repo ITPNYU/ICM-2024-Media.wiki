@@ -4,10 +4,38 @@
 
 | Class notes |
 |---------|
-| - [Week 1 Notes: Drawing](https://www.notion.so/icm-nun-f24/Week-1-Notes-Drawing-c2d421ba4dc54652bb590d04a0f8b960?pvs=4)<br>- [Week 2 Notes: Animation](https://www.notion.so/icm-nun-f24/Week-2-Notes-Animation-d9599ed280724cd3a34331b568fb933e?pvs=4)<br>- [Week 3 Notes: Conditional Logic](https://www.notion.so/icm-nun-f24/Week-3-Notes-Conditional-Logic-104d23c9b53b807a94ffd2c1705cdafb?pvs=4)<br>- [Week 4 Notes: Loops](https://www.notion.so/icm-nun-f24/Week-4-Notes-Loops-105d23c9b53b806eb7ffc4c5d0df81d7?pvs=4)<br>- [Week 5 Notes: Functions](https://www.notion.so/icm-nun-f24/Week-5-Notes-Functions-10ed23c9b53b803ab723f0d3dc12ed8d?pvs=4)<br>- [Week 6 Notes: Arrays and Objects](https://www.notion.so/icm-nun-f24/Week-6-Notes-Arrays-and-Objects-119d23c9b53b80a0b2b4ff0a8150afb0?pvs=4)<br>- [Week 7 Notes: HTML / CSS / DOM](https://www.notion.so/icm-nun-f24/Week-7-Notes-HTML-CSS-DOM-127d23c9b53b80158dd5d4845149fbb8?pvs=4)<br>- [Week 8 Notes: Images and Videos](https://www.notion.so/icm-nun-f24/Week-8-Notes-Images-and-Videos-127d23c9b53b80a9a6d8f5d5f0e65540?pvs=4)<br>- [Week 9 Notes: Pixels](https://www.notion.so/icm-nun-f24/Week-9-Notes-Pixels-127d23c9b53b80ac9c22ecccb57cad08?pvs=4)<br>|
+| - [Week 1 Notes: Drawing](https://www.notion.so/icm-nun-f24/Week-1-Notes-Drawing-c2d421ba4dc54652bb590d04a0f8b960?pvs=4)<br>- [Week 2 Notes: Animation](https://www.notion.so/icm-nun-f24/Week-2-Notes-Animation-d9599ed280724cd3a34331b568fb933e?pvs=4)<br>- [Week 3 Notes: Conditional Logic](https://www.notion.so/icm-nun-f24/Week-3-Notes-Conditional-Logic-104d23c9b53b807a94ffd2c1705cdafb?pvs=4)<br>- [Week 4 Notes: Loops](https://www.notion.so/icm-nun-f24/Week-4-Notes-Loops-105d23c9b53b806eb7ffc4c5d0df81d7?pvs=4)<br>- [Week 5 Notes: Functions](https://www.notion.so/icm-nun-f24/Week-5-Notes-Functions-10ed23c9b53b803ab723f0d3dc12ed8d?pvs=4)<br>- [Week 6 Notes: Arrays and Objects](https://www.notion.so/icm-nun-f24/Week-6-Notes-Arrays-and-Objects-119d23c9b53b80a0b2b4ff0a8150afb0?pvs=4)<br>- [Week 7 Notes: HTML / CSS / DOM](https://www.notion.so/icm-nun-f24/Week-7-Notes-HTML-CSS-DOM-127d23c9b53b80158dd5d4845149fbb8?pvs=4)<br>- [Week 8 Notes: Images and Videos](https://www.notion.so/icm-nun-f24/Week-8-Notes-Images-and-Videos-127d23c9b53b80a9a6d8f5d5f0e65540?pvs=4)<br>- [Week 9 Notes: Pixels](https://www.notion.so/icm-nun-f24/Week-9-Notes-Pixels-127d23c9b53b80ac9c22ecccb57cad08?pvs=4)<br>- [Week 10 Notes: Sound I](https://icm-nun-f24.notion.site/Week-10-Notes-Sound-I-13bd23c9b53b80548c36e62e40fae22b?pvs=4)<br>|
 
 
 ***
+## Week 10
+### Resources from class:
+* [CLASS NOTES](https://icm-nun-f24.notion.site/Week-10-Notes-Sound-I-13bd23c9b53b80548c36e62e40fae22b?pvs=4)  
+
+### Assignment:
+* DO:
+   - [Complete this worksheet](https://docs.google.com/document/d/1JQfQHLtt4iJQkdEqsT0CQO2oNj5qRbkw/edit?usp=sharing&ouid=102559464937393604018&rtpof=true&sd=true).
+   - [Train your ears](https://editor.p5js.org/icm4.0/sketches/ugARgFTL7) - Follow the directions at the top of the sketch. Save an image of your best attempt and [upload it here](https://drive.google.com/drive/folders/1z0PTmLtj9s2RoYk_MTVxxL-HdzMY7GAE?usp=sharing).
+   - Work in pairs. Due in 2 weeks. Create a 60s sound composition. No visuals. Just sound.
+      - What parameters of sound are you working with? Texture, rhythm, melody, something else?
+      - Prepare 2-5 words to describe the sound as it progresses over the 60s. 
+      - Create a blog post documenting your work. Include links to other projects that serve as references, inspiration, or deal with similar ideas as your piece.
+
+* READ AND WATCH:
+   * [Watch: Notes and Neurons: In Search of the Common Chorus](https://www.youtube.com/watch?v=S0kCUss0g9Q&t=0s)
+      * [Is music the same if you already know what to expect?](https://www.youtube.com/watch?v=S0kCUss0g9Q&t=1593s)
+      * [Pitch, rhythm and timbre.](https://www.youtube.com/watch?v=S0kCUss0g9Q&t=1940s)
+      * [Is rhythm different across cultures?](https://www.youtube.com/watch?v=S0kCUss0g9Q&t=2335s)
+      * [Comparing musical predictions across cultures](https://www.youtube.com/watch?v=S0kCUss0g9Q&t=2700s)
+      * [Bobby McFerrin demonstrates the power of the pentatonic](https://www.youtube.com/watch?v=S0kCUss0g9Q&t=3534s)
+      * [Is music apart of speech?](https://www.youtube.com/watch?v=S0kCUss0g9Q&t=3850s)
+   * Reflection: Come to class prepared to talk about: What are the parameters of music discussed in the Notes and Neurons panel? 
+   * Short videos and articles:
+      * [Why repeating words sound like music to your brain](https://www.theverge.com/2018/6/8/17443170/repeating-words-sound-to-song-auditory-illusion) - Focus on the last example: "But they sometimes behave so strangely."
+      * [Solfege Tutorial](https://www.jonbjorkmusic.com/tutorials) | [Video](https://www.youtube.com/watch?v=mEopSLv5oas)
+      * Introduction to the noise() function: [Tutorial](https://www.youtube.com/watch?v=Qf4dIN99e2w) | [Reference](https://p5js.org/reference/#/p5/noise)
+
+
 ## Week 9: Pixels
 ### Resources from class:
 * [CLASS NOTES](https://www.notion.so/icm-nun-f24/Week-9-Notes-Pixels-127d23c9b53b80ac9c22ecccb57cad08)   
