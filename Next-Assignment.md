@@ -1,6 +1,6 @@
 ## Week 11
 * RESOURCES FROM CLASS:
-   - [Sound Part 2](https://github.com/ITPNYU/ICM-2023-Media/blob/master/weeks/04_sound.md)
+   - [Sound Part 2](https://github.com/ITPNYU/ICM-2024-Media/blob/master/weeks/04_sound.md)
    - Code Examples:
       - [Melody Maker](https://editor.p5js.org/icm4.0/sketches/n8dJlFNOB)
          - [noise()](https://p5js.org/reference/#/p5/noise) | [noise() tutorial](https://www.youtube.com/watch?v=Qf4dIN99e2w)      - [Harmony Maker](https://editor.p5js.org/icm4.0/sketches/NArBLGfRM)
@@ -32,7 +32,7 @@
       - DO NOT simply mix existing sound files together. Discover something that you can't do using audio software by designing your own algorithm.    
 
 * READ AND WATCH:
-   - [3 Tutorial Videos for Text Manipulation](https://github.com/ITPNYU/ICM-2023-Media/blob/master/weeks/05_text.md#tutorials)
+   - [3 Tutorial Videos for Text Manipulation](https://github.com/ITPNYU/ICM-2024-Media/blob/master/weeks/05_text.md#tutorials)
 
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code)
