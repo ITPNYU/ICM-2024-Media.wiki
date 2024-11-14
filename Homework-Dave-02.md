@@ -70,11 +70,6 @@ ICM Code 2024 Homework and Class Review - David Stein
 
 
 
-   - Work in pairs. Due in 2 weeks. Create a 60s sound composition. No visuals. Just sound.
-      - What parameters of sound are you working with? Texture, rhythm, melody, something else?
-      - Prepare 2-5 words to describe the sound as it progresses over the 60s. 
-      - Create a blog post documenting your work. Include links to other projects that serve as references, inspiration, or deal with similar ideas as your piece.
-
 * READ AND WATCH:
    * [Watch: Notes and Neurons: In Search of the Common Chorus](https://www.youtube.com/watch?v=S0kCUss0g9Q&t=0s)
       * [Is music the same if you already know what to expect?](https://www.youtube.com/watch?v=S0kCUss0g9Q&t=1593s)
