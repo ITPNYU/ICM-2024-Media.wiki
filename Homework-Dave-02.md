@@ -32,6 +32,8 @@ ICM Code 2024 Homework and Class Review - David Stein
 - Follow the directions at the top of the sketch. Save an image of your best attempt and [upload it here](https://drive.google.com/drive/folders/1Bj3YR-3N0pdVw43Rxz9zStqzrL3GQ38N?usp=sharing).
 
 
+* ASSIGNMENT:
+
     - Work in pairs. Due next week. 
     - Create a blog post documenting your work. Also include links to other projects that serve as references, inspiration, or deal with similar ideas as your piece.
     - If you use noise() or random(), use noiseSeed(0) and randomSeed(0) so you generate the same series of numbers each time you run the sketch.
