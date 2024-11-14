@@ -13,6 +13,69 @@ The following is an overview of how we will be spending class time over the next
 
 ICM Code 2024 Homework and Class Review - David Stein
 
+## Week 11
+* RESOURCES FROM CLASS:
+  - [P5 Play Notes](https://colonelpanix.notion.site/P5-Play-13b1fa2e49d98072b07debbbd8484ffc?pvs=4) 
+
+
+* OPTIONAL ALTERNATIVES ON SOUND:
+   - [Sound Part 2](https://github.com/ITPNYU/ICM-2024-Media/blob/master/weeks/04_sound.md)
+   - Code Examples:
+      - [Melody Maker](https://editor.p5js.org/icm4.0/sketches/n8dJlFNOB)
+         - [noise()](https://p5js.org/reference/#/p5/noise) | [noise() tutorial](https://www.youtube.com/watch?v=Qf4dIN99e2w)      - [Harmony Maker](https://editor.p5js.org/icm4.0/sketches/NArBLGfRM)
+      - [Modulo Drum](https://editor.p5js.org/icm4.0/sketches/FzyRXOvyy)
+      - [Loopy Drum](https://editor.p5js.org/icm4.0/sketches/_ZHgs0L2V)
+      - [Shifting pitch using playback rate](https://editor.p5js.org/icm4.0/sketches/mwnxfxQe5w)
+      - [Record and Loop Mic Samples](https://editor.p5js.org/icm4.0/sketches/8-VXVgaJO)
+   - Listening Examples
+      - [Doe-a-Deer](https://www.youtube.com/watch?v=drnBMAEA3AM)
+      - [Thai Weightlifter X Space Odyssey](https://drive.google.com/file/d/1NIHbO7qBAcAfeoInTJ8YYEhoIG54858d/view)
+      - [It's a hard rain a gonna fallin'](https://www.youtube.com/watch?v=T5al0HmR4to)
+      - [O mio caro babbino](https://www.youtube.com/watch?v=RxZSP1Dc78Q&feature=youtu.be&t=50)
+      - [Drumming by Steve Reich](https://www.youtube.com/watch?v=doJk4yPwJDk&ab_channel=PDXPercussionGroup)
+      - [Les Percussions de Kouroussa](https://www.youtube.com/watch?v=BdBRuHuUhJo&ab_channel=LesPercussionsdeKouroussa)
+
+* DO:
+    - Work in pairs. Due next week. 
+    - Create a blog post documenting your work. Also include links to other projects that serve as references, inspiration, or deal with similar ideas as your piece.
+    - If you use noise() or random(), use noiseSeed(0) and randomSeed(0) so you generate the same series of numbers each time you run the sketch.
+    - If the change happens through user interaction, plan out the interaction ahead of time so the change is both intentional and repeatable. We will experience each project 2x.
+
+    - OPTION 1: Build a web-based musical instrument in P5
+        - Choose several samples that will make up the sounds from the instrument. See Dave's [Class Notes](https://colonelpanix.notion.site/ICM-Code-Week-10-Sound-Module-Review-p5Sound-1371fa2e49d980fd9b74f284c0356062) for sound resources.
+        - Optionally include the P5 Sound Synthesizer functionality within your instrument to create your own sounds.
+        - Consider how the user will interact with the instrument and the visual feedback they will receive when triggering sounds.
+        - Prepare 1-3 words to describe the piece. Listen to what you've made. Adjust your words. 
+        - Ideas for what you could do:
+            - Take a look at some of the following examples for inspiration:
+            [Groove Pizza](https://apps.musedlab.org/groovepizza/?source=pub&museid=WD1fwrT2x&show-grid=true&multi-lock=&brainpop=false&midimap=&)
+            [Blob Opera](https://artsandculture.google.com/experiment/blob-opera/AAHWrq360NcGbw?hl=en&cp=e30.)
+            [Incredibox](https://www.incredibox.com/demo/)
+            [Plink](https://dinahmoelabs.com/plink/)
+            [Tones](https://www.tones.fm/tones/calm)
+            - In addition to playing different samples, try implementing notes in a scale by changing the playback rate of your sample using pitch ratios: [More about scales.](https://en.wikipedia.org/wiki/Scale_(music))
+
+
+   - OPTION 2: Build a 60s algorithmic sound composition. 
+        - You can use samples, looping and interaction, but be sure to incorporate an algorithmic component to your composition. 
+        - Visuals are OK, but if a significant part of your assignment is visuals, you should have scheduled changes occur throughout the piece that correspond to the sounds that we hear.
+        - Prepare 1-3 words to describe the piece. Listen to what you've made. Adjust your words. 
+        - Ideas for what you could do:
+            - Design a melody using [this process](https://www.edmprod.com/ultimate-melody-guide/) and figure out an algorithmic way to generate it.
+            - Record bits of spoken word and loop them to create music. See [SoundRecorder() Looper](https://editor.p5js.org/icm4.0/sketches/FSIOKFpR4)
+            - Use sound samples and manipulate their playback rate() to control pitch instead of the oscillator.
+            - Try implementing a different scale with different pitch ratios: [More about scales.](https://en.wikipedia.org/wiki/Scale_(music))
+            - Play with Timbre and make use of [p5 Sound's post-processing features](https://p5js.org/reference/#/libraries/p5.sound): Delay, Filter, Reverb, Convolver etc.
+            - DO NOT simply mix existing sound files together. Discover something that you can't do using audio software by designing your own algorithm.    
+
+* READ AND WATCH:
+   - [3 Tutorial Videos for Text Manipulation](https://github.com/ITPNYU/ICM-2024-Media/blob/master/weeks/05_text.md#tutorials)
+
+#### Homework Links
+   * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code)
+***
+
+
 ## Week 10
 * [Notes from Class](https://colonelpanix.notion.site/ICM-Code-Week-10-Sound-Module-Review-p5Sound-1371fa2e49d980fd9b74f284c0356062)
 * ADDITIONAL RESOURCES FROM CLASS:
