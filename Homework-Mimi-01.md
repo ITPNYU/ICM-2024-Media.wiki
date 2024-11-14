@@ -31,7 +31,7 @@
       - Use sound samples and manipulate their playback rate() to control pitch instead of the oscillator.
       - Try implementing a different scale with different pitch ratios: [More about scales.](https://en.wikipedia.org/wiki/Scale_(music))
       - Play with Timbre and make use of [p5 Sound's post-processing features](https://p5js.org/reference/#/libraries/p5.sound): Delay, Filter, Reverb, Convolver etc.
-      - DO NOT simply mix existing sound files together. Discover something that you can't do using audio software by designing your own algorithm.    
+      - Don't simply mix existing sound files together. Discover something that you can't do using audio software by designing your own algorithm.    
 
 * READ AND WATCH:
    - [3 Tutorial Videos for Text Manipulation](https://github.com/ITPNYU/ICM-2024-Media/blob/master/weeks/05_text.md#tutorials)
