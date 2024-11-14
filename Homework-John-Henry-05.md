@@ -234,6 +234,8 @@ from Ellen
 
 ### Sound Synthesis Resources:
 
+- [thecodingtrain.com sound-synthesis](https://thecodingtrain.com/tracks/sound/sound/6-sound-synthesis)
+
 - [Week 11 Sound: Synthesis - syllabus resources](https://github.com/ITPNYU/ICM-2024-Media/blob/master/weeks/04_sound.md)
 
 - [Sketches from video tutorial](https://editor.p5js.org/jht1493/collections/yKaB3Zfsm)
