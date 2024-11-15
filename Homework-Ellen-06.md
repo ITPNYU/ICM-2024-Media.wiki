@@ -563,6 +563,7 @@ Thanks to [IMA Intro to ML for the Arts (Fall
 <summary>Related projects</summary>
 
 - Articles / podcasts
+  - [Sonic Alchemy: Exploring the Art of Generative Sound](https://unitlondon.com/voices/sonic-alchemy/)
   - [Music Is More Than Just
     Sound](https://www.nytimes.com/2024/04/25/arts/design/san-francisco-museum-sound.html?smid=nytcore-ios-share&referringSource=articleShare&sgrp=c-cb)*
   - [NYTimes Magazine Sonic
