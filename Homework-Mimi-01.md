@@ -38,7 +38,7 @@
 
 #### Homework Links
    * Audrey Oh & Nasif Rincón Romaite -- [Blog Post](https://itp.nasif.co/classes/icm-media/), [Sketch: A Digital Pitying](https://editor.p5js.org/nasif-co/sketches/QRYdhD3cB)
-   * Will & Jiyou -- 
+   * Will & Jiyou -- [Sound Sketch with Bell, Dog, and Cat](https://editor.p5js.org/willxuan99/sketches/YZ8-jR5B2)
 ***
 
 ## Week 10
