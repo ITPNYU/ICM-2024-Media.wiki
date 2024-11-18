@@ -38,7 +38,7 @@
 
 #### Homework Links
    * Audrey Oh & Nasif Rincón Romaite -- [Blog Post](https://itp.nasif.co/classes/icm-media/), [Sketch: A Digital Pitying](https://editor.p5js.org/nasif-co/sketches/QRYdhD3cB)
-
+   * Will & Jiyou -- 
 ***
 
 ## Week 10
