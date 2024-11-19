@@ -4,11 +4,38 @@
 
 | Class notes |
 |---------|
-| - [Week 1 Notes: Drawing](https://www.notion.so/icm-nun-f24/Week-1-Notes-Drawing-c2d421ba4dc54652bb590d04a0f8b960?pvs=4)<br>- [Week 2 Notes: Animation](https://www.notion.so/icm-nun-f24/Week-2-Notes-Animation-d9599ed280724cd3a34331b568fb933e?pvs=4)<br>- [Week 3 Notes: Conditional Logic](https://www.notion.so/icm-nun-f24/Week-3-Notes-Conditional-Logic-104d23c9b53b807a94ffd2c1705cdafb?pvs=4)<br>- [Week 4 Notes: Loops](https://www.notion.so/icm-nun-f24/Week-4-Notes-Loops-105d23c9b53b806eb7ffc4c5d0df81d7?pvs=4)<br>- [Week 5 Notes: Functions](https://www.notion.so/icm-nun-f24/Week-5-Notes-Functions-10ed23c9b53b803ab723f0d3dc12ed8d?pvs=4)<br>- [Week 6 Notes: Arrays and Objects](https://www.notion.so/icm-nun-f24/Week-6-Notes-Arrays-and-Objects-119d23c9b53b80a0b2b4ff0a8150afb0?pvs=4)<br>- [Week 7 Notes: HTML / CSS / DOM](https://www.notion.so/icm-nun-f24/Week-7-Notes-HTML-CSS-DOM-127d23c9b53b80158dd5d4845149fbb8?pvs=4)<br>- [Week 8 Notes: Images and Videos](https://www.notion.so/icm-nun-f24/Week-8-Notes-Images-and-Videos-127d23c9b53b80a9a6d8f5d5f0e65540?pvs=4)<br>- [Week 9 Notes: Pixels](https://www.notion.so/icm-nun-f24/Week-9-Notes-Pixels-127d23c9b53b80ac9c22ecccb57cad08?pvs=4)<br>- [Week 10 Notes: Sound I](https://icm-nun-f24.notion.site/Week-10-Notes-Sound-I-13bd23c9b53b80548c36e62e40fae22b?pvs=4)<br>|
+| - [Week 1 Notes: Drawing](https://www.notion.so/icm-nun-f24/Week-1-Notes-Drawing-c2d421ba4dc54652bb590d04a0f8b960?pvs=4)<br>- [Week 2 Notes: Animation](https://www.notion.so/icm-nun-f24/Week-2-Notes-Animation-d9599ed280724cd3a34331b568fb933e?pvs=4)<br>- [Week 3 Notes: Conditional Logic](https://www.notion.so/icm-nun-f24/Week-3-Notes-Conditional-Logic-104d23c9b53b807a94ffd2c1705cdafb?pvs=4)<br>- [Week 4 Notes: Loops](https://www.notion.so/icm-nun-f24/Week-4-Notes-Loops-105d23c9b53b806eb7ffc4c5d0df81d7?pvs=4)<br>- [Week 5 Notes: Functions](https://www.notion.so/icm-nun-f24/Week-5-Notes-Functions-10ed23c9b53b803ab723f0d3dc12ed8d?pvs=4)<br>- [Week 6 Notes: Arrays and Objects](https://www.notion.so/icm-nun-f24/Week-6-Notes-Arrays-and-Objects-119d23c9b53b80a0b2b4ff0a8150afb0?pvs=4)<br>- [Week 7 Notes: HTML / CSS / DOM](https://www.notion.so/icm-nun-f24/Week-7-Notes-HTML-CSS-DOM-127d23c9b53b80158dd5d4845149fbb8?pvs=4)<br>- [Week 8 Notes: Images and Videos](https://www.notion.so/icm-nun-f24/Week-8-Notes-Images-and-Videos-127d23c9b53b80a9a6d8f5d5f0e65540?pvs=4)<br>- [Week 9 Notes: Pixels](https://www.notion.so/icm-nun-f24/Week-9-Notes-Pixels-127d23c9b53b80ac9c22ecccb57cad08?pvs=4)<br>- [Week 10 Notes: Sound I](https://icm-nun-f24.notion.site/Week-10-Notes-Sound-I-13bd23c9b53b80548c36e62e40fae22b?pvs=4)<br>- [Week 11 Notes: Sound II](https://icm-nun-f24.notion.site/Week-11-Notes-Sound-II-142d23c9b53b806aa413c7e55e14531c?pvs=4)<br>|
 
 
 ***
-## Week 10
+## Week 11: Sound II
+### Resources from class:
+* [CLASS NOTES](https://icm-nun-f24.notion.site/Week-11-Notes-Sound-II-142d23c9b53b806aa413c7e55e14531c?pvs=4)  
+### Assignment:
+* DO:
+   - Work in pairs. Due next Monday. Build a 60s algorithmic sound composition. No visuals. Just sound. 
+      - You can use samples, looping and interaction, but be sure to incorporate an algorithmic component to your composition. 
+      - Prepare 1-3 words to describe the piece. Listen to what you've made. Adjust your words. 
+      - Create a blog post documenting your work. Also include links to other projects that serve as references, inspiration, or deal with similar ideas as your piece.
+      - If you use `noise()` or `random()`, use `noiseSeed(0)` and `randomSeed(0)` so you generate the same series of numbers each time you run the sketch.
+      - If the change happens through user interaction, plan out the interaction ahead of time so the change is both intentional and repeatable. We will experience each project 2x.
+   - Ideas for what you could do:
+      - Design a melody using [this process](https://www.edmprod.com/ultimate-melody-guide/) and figure out an algorithmic way to generate it.
+      - Record bits of spoken word and loop them to create music. See [SoundRecorder() Looper](https://editor.p5js.org/icm4.0/sketches/FSIOKFpR4)
+      - Use sound samples and manipulate their playback rate() to control pitch instead of the oscillator.
+      - Try implementing a different scale with different pitch ratios: [More about scales.](https://en.wikipedia.org/wiki/Scale_(music))
+      - Play with Timbre and make use of [p5 Sound's post-processing features](https://p5js.org/reference/#/libraries/p5.sound): Delay, Filter, Reverb, Convolver etc.
+      - Don't simply mix existing sound files together. Discover something that you can't do using audio software by designing your own algorithm.    
+
+* READ AND WATCH:
+   - [3 Tutorial Videos for Text Manipulation](https://github.com/ITPNYU/ICM-2024-Media/blob/master/weeks/05_text.md#tutorials)
+
+### Homework Links
+   * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code)
+
+
+
+## Week 10: Sound I
 ### Resources from class:
 * [CLASS NOTES](https://icm-nun-f24.notion.site/Week-10-Notes-Sound-I-13bd23c9b53b80548c36e62e40fae22b?pvs=4)  
 
