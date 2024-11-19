@@ -9,8 +9,10 @@
    - [Count Words](https://editor.p5js.org/icm4.0/sketches/-mE9aOLiU)
 
 * READ AND WATCH:
-   - Read [Machines Beat Humans on a Reading Test. But Do They Understand?](https://www.quantamagazine.org/machines-beat-humans-on-a-reading-test-but-do-they-understand-20191017)
-      * What does it mean to understanding something?
+   - Read [Machines Beat Humans on a Reading Test. But Do They Understand?](https://docs.google.com/document/d/18uBTpWsFT22fkcXlItcxg3Sl0LXz4ueNOGfVZV2gCdI/edit?usp=sharing)
+      * What does it mean to understand something?
+      * Highlight 1 thing you understand and 1 thing you don't understand. Don't repeat what others have highlighted.
+
    - Watch [Teachable Machine: Image Classification](https://www.youtube.com/watch?v=kwcillcWOg0)
    - Extra: [Next Gen ml5 Examples](https://editor.p5js.org/ml5/collections/pUzWMkdmE) | [Documentation](https://github.com/ml5js/ml5-next-gen/blob/main/documentation.md)
 
