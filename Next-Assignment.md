@@ -11,7 +11,9 @@
 * READ AND WATCH:
    - Read [Machines Beat Humans on a Reading Test. But Do They Understand?](https://docs.google.com/document/d/18uBTpWsFT22fkcXlItcxg3Sl0LXz4ueNOGfVZV2gCdI/edit?usp=sharing)
       * What does it mean to understand something?
-      * Highlight 1 thing you understand and 1 thing you don't understand. Don't repeat what others have highlighted.
+         * Highlight 1 thing you understand.
+         * And 1 thing you don't understand. 
+         * Don't repeat what others have highlighted.
 
    - Watch [Teachable Machine: Image Classification](https://www.youtube.com/watch?v=kwcillcWOg0)
    - Extra: [Next Gen ml5 Examples](https://editor.p5js.org/ml5/collections/pUzWMkdmE) | [Documentation](https://github.com/ml5js/ml5-next-gen/blob/main/documentation.md)
