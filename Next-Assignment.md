@@ -5,10 +5,11 @@
    - [String documentation](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)
    - [Regular Expression Builder](https://regexr.com/)
    - [Display Strings](https://editor.p5js.org/icm4.0/sketches/Bx95ZWp2z)
-   - [Re-order Words](https://editor.p5js.org/icm4.0/sketches/cgHx2OeKd) | [Text Samples](https://drive.google.com/drive/folders/1wyz0RlFnuqqYK_VXalLM1YCIlzwHRA4r?usp=sharing)
+   - [Random Word Scramble](https://editor.p5js.org/icm4.0/sketches/cgHx2OeKd) | [Text Samples](https://drive.google.com/drive/folders/11CFgDQy2kaVU-VzTbNnmZjMqIVT1Im-m?usp=sharing)
    - [Count Words](https://editor.p5js.org/icm4.0/sketches/-mE9aOLiU)
 
 * READ AND WATCH:
+   - Before you read: Spend some time looking at the Random Word Scramble](https://editor.p5js.org/icm4.0/sketches/cgHx2OeKd) and try and formulate your own theory about how to improve the algorithm to be better at generating "sensical" sequences of words.
    - Read [Machines Beat Humans on a Reading Test. But Do They Understand?](https://docs.google.com/document/d/18uBTpWsFT22fkcXlItcxg3Sl0LXz4ueNOGfVZV2gCdI/edit?usp=sharing)
       * What does it mean to understand something?
          * Highlight 1 thing you understand.
