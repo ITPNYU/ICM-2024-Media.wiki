@@ -73,6 +73,7 @@ ICM Code 2024 Homework and Class Review - David Stein
 
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code)
+* Junqi Zhang -- [Blog](https://fuzzy-mask-71e.notion.site/Intro-to-Comp-Media-6fc8064ff5674186967266ebe722e216?pvs=4), [Knot String Palette](https://editor.p5js.org/JaceyLynn/sketches/mFE5Eboig)
 ***
 
 
