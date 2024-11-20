@@ -38,7 +38,7 @@
 
 #### Homework Links
    * Audrey Oh & Nasif Rincón Romaite -- [Blog Post](https://itp.nasif.co/classes/icm-media/), [Sketch: A Digital Pitying](https://editor.p5js.org/nasif-co/sketches/QRYdhD3cB)
-   * Will & Jiyou -- [Sound Sketch with Bell, Dog, and Cat](https://editor.p5js.org/willxuan99/sketches/YZ8-jR5B2)
+   * Will & Jiyou -- [Sound Sketch with Bell, Dog, and Cat](https://editor.p5js.org/willxuan99/sketches/YZ8-jR5B2), [Will's Blog](https://060047.cargo.site/week11icm), [Jiyou's Blog](https://blog.jiyou-park.works/2024/11/06/intro-to-comp-media-media-pixel-manipulation/)
    * Amelia, Ranjani & Robert -- [Sketch: The Persistence of Memory](https://editor.p5js.org/rmm10105/sketches/SXL7Li4sQ) [Blog Post](https://docs.google.com/document/d/1M1mzbb4ZdfXiKOKpnrD9p-v_jvDmWeJnY4nuqEGS1ic/edit?usp=sharing)
    * Beverly & Luna -- [Time to Party](https://editor.p5js.org/bevyip/sketches/pegI0nkUF) | [Blog](https://www.notion.so/bevyip/Week-11-1435b3e7f9e780d2a17cc1509e461ae7?pvs=4)
    * Chris & Jinnie -- [Chris's Blog Post](https://cautious-pine-5c5.notion.site/ICM-Week-10-11-Sound-141641f8a5e680f7902ae92c4354e184), [Jinnie's Blog Post](https://berry-forest-8c7.notion.site/ICM-Assignment-11-Sound-13fe8d2bab5d80ee8b8ce3c2dee548ea?pvs=4), [Sound Sketch](https://editor.p5js.org/Chris-ITP/sketches/wSdC_s6bI)
