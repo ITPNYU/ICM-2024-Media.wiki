@@ -34,6 +34,10 @@
 * READ AND WATCH:
    - [3 Tutorial Videos for Text Manipulation](https://github.com/ITPNYU/ICM-2024-Media/blob/master/weeks/05_text.md#tutorials)
 
+#### Homework Links
+  * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code)
+  * Devan + Taigen -- [Taigen's Blog](https://slash-emu-5ca.notion.site/Week-11-Algorithmic-sound-composition-144154fb8e5780cfa926ec3e7a25c330), [Devan's Blog](https://devankws.notion.site/a-very-good-place-to-start-week-11-1409b2008339807593c8c52ca56ea986), [Composition](https://editor.p5js.org/Taigen2457/sketches/XkhhgVXxX)
+
 ***
 
 ## Week 10
