@@ -44,6 +44,7 @@
    * Chris & Jinnie -- [Chris's Blog Post](https://cautious-pine-5c5.notion.site/ICM-Week-10-11-Sound-141641f8a5e680f7902ae92c4354e184), [Jinnie's Blog Post](https://berry-forest-8c7.notion.site/ICM-Assignment-11-Sound-13fe8d2bab5d80ee8b8ce3c2dee548ea?pvs=4), [Sound Sketch](https://editor.p5js.org/Chris-ITP/sketches/wSdC_s6bI)
    * Yafira Martinez & Ping Lin -- [Sketch: Ambient Glitchscape](https://editor.p5js.org/electrocute/sketches/3QmpwgcuY), [Blog Post](https://electrocuteitp.wordpress.com/2024/11/19/crafting-an-ambient-glitchscape-a-collaborative-sound-exploration/)
    * DJ & Marven -- [Sketch: Loop Station Performance](https://editor.p5js.org/fl4me.boi/full/lDTd60opT), [Sketch: C Major Wave piano](https://editor.p5js.org/MarvenMa/sketches/cadtuWDgR), [DJ Blog Post](https://www.notion.so/fl4me/Sound-Assignment-1405f3e6c8b88096a7fec6ce93fd338d), [Marven Blog Post](https://www.notion.so/marvenma/Sound-blog-144ffbdcf8ce80118141e7050cdb2f93)
+   * MJ & Alanna -- [Sketch: Spoken Rhythms](https://editor.p5js.org/alannabean/sketches/ABbwA5Qlm), [Blog Post](https://alannaokun.notion.site/Computational-Media-Week-11-143e331480c0806d9115d28e86d6bc9e)
 ***
 
 ## Week 10
