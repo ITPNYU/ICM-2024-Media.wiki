@@ -75,6 +75,7 @@ ICM Code 2024 Homework and Class Review - David Stein
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code)
 * Junqi Zhang -- [Blog](https://fuzzy-mask-71e.notion.site/Intro-to-Comp-Media-6fc8064ff5674186967266ebe722e216?pvs=4), [Knot String Palette](https://editor.p5js.org/JaceyLynn/sketches/mFE5Eboig)
 * tina yu -- [blog](https://tinayuitp.notion.site/sound-project-137a418032fc8049abfbd9c4b7dea5ae?pvs=4), [code](https://editor.p5js.org/tinaaayu/sketches/k4UdL52f_)
+* Sky & Jenn -- [Rain Drop}(https://editor.p5js.org/Sky-Seo/full/cwRyWiTWg)
 ***
 
 
