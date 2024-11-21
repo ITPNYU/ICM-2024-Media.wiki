@@ -40,7 +40,7 @@
   * Sana + Ender - [Sana's Blog](https://saalimohamed17.wixsite.com/portfolio/post/sound-journey), [Polyrhythmic Birds with Piano](https://editor.p5js.org/saalimoo/sketches/hzDYDrEfx)
   * B + Mark - [Lawful Freestyler](https://editor.p5js.org/mc5859/sketches/AfvOOSCju), [Mark's Blog](https://lush-drop-67e.notion.site/ICM-W11-Lab-1426bb0c05a5803a9143e677382d7502), 
   * Prisha + Fabri - [Fabri's Blog](https://olivine-moat-456.notion.site/ICM-Tecno-Teentaal-1452e7baf50d80feab4ddfeda61d3362), [Techno Teentaal](https://editor.p5js.org/prishajain/sketches/rLgcpXG-m)
-  * Xueyu + Chloe - [Forest Tribes](https://editor.p5js.org/Xueyu333/full/bQkzHWqkC), [Xueyu's blog](https://www.notion.so/xueyuli/WEEK-11-1408c08bfd9e80e19c01c4558706bbd5)
+  * Xueyu + Chloe - [Forest Tribes](https://editor.p5js.org/Xueyu333/sketches/bQkzHWqkC), [Xueyu's blog](https://www.notion.so/xueyuli/WEEK-11-1408c08bfd9e80e19c01c4558706bbd5)
 ***
 
 ## Week 10
