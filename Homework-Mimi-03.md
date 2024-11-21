@@ -42,6 +42,7 @@
   * Prisha + Fabri - [Fabri's Blog](https://olivine-moat-456.notion.site/ICM-Tecno-Teentaal-1452e7baf50d80feab4ddfeda61d3362), [Techno Teentaal](https://editor.p5js.org/prishajain/sketches/rLgcpXG-m)
   * Xueyu + Chloe - [Forest Tribes](https://editor.p5js.org/Xueyu333/sketches/bQkzHWqkC), [Xueyu's blog](https://www.notion.so/xueyuli/WEEK-11-1408c08bfd9e80e19c01c4558706bbd5)
   * Joe + Amanda - [Flavor of sounds](https://editor.p5js.org/JK-Amanda-Goo/sketches/Ngf6urmBP)
+  * Haoren + Noah - [Synthesized Nightscape](https://editor.p5js.org/hz2315/sketches/1XPjzlgeO)
 ***
 
 ## Week 10
