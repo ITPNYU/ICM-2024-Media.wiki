@@ -38,7 +38,7 @@
   * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code)
   * Devan + Taigen -- [Taigen's Blog](https://slash-emu-5ca.notion.site/Week-11-Algorithmic-sound-composition-144154fb8e5780cfa926ec3e7a25c330), [Devan's Blog](https://devankws.notion.site/a-very-good-place-to-start-week-11-1409b2008339807593c8c52ca56ea986), [Composition](https://editor.p5js.org/Taigen2457/sketches/XkhhgVXxX)
   * Sana + Ender - [Sana's Blog](https://saalimohamed17.wixsite.com/portfolio/post/sound-journey), [Polyrhythmic Birds with Piano](https://editor.p5js.org/saalimoo/sketches/hzDYDrEfx)
-  * B + Mark - [Lawful Freestyler](https://editor.p5js.org/mc5859/sketches/AfvOOSCju), [Mark's Blog](https://lush-drop-67e.notion.site/ICM-W11-Lab-1426bb0c05a5803a9143e677382d7502), [B's Blog](https://www.bethanylwu.com/nyu-itp/icm-week10-11)
+  * B + Mark - [Mark's Blog](https://lush-drop-67e.notion.site/ICM-W11-Lab-1426bb0c05a5803a9143e677382d7502), [B's Blog](https://www.bethanylwu.com/nyu-itp/icm-week10-11), [Lawful Freestyler](https://editor.p5js.org/mc5859/sketches/AfvOOSCju)
   * Prisha + Fabri - [Fabri's Blog](https://olivine-moat-456.notion.site/ICM-Tecno-Teentaal-1452e7baf50d80feab4ddfeda61d3362), [Techno Teentaal](https://editor.p5js.org/prishajain/sketches/rLgcpXG-m)
   * Xueyu + Chloe - [Forest Tribes](https://editor.p5js.org/Xueyu333/sketches/bQkzHWqkC), [Xueyu's blog](https://www.notion.so/xueyuli/WEEK-11-1408c08bfd9e80e19c01c4558706bbd5)
   * Joe + Amanda - [Flavor of sounds](https://editor.p5js.org/JK-Amanda-Goo/sketches/Ngf6urmBP), [Amanda's blog](https://persistent-verbena-276.notion.site/Flavors-of-sound-145921b65a5180fbbf7dc3cb101bc3e9?pvs=73)
