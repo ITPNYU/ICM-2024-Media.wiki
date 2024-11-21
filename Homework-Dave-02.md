@@ -13,6 +13,44 @@ The following is an overview of how we will be spending class time over the next
 
 ICM Code 2024 Homework and Class Review - David Stein
 
+## Week 12
+
+* RESOURCES FROM CLASS:
+   - [Dave's Notes](https://colonelpanix.notion.site/ICM-Media-Week-12-Working-with-Text-1431fa2e49d9806cb80bf7f65905b9b4)
+   - [Text](https://github.com/ITPNYU/ICM-2024-Media/blob/master/weeks/05_text.md)
+   - [String documentation](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)
+   - [Regular Expression Builder](https://regexr.com/)
+   - [Display Strings](https://editor.p5js.org/icm4.0/sketches/Bx95ZWp2z)
+   - [Random Word Scramble](https://editor.p5js.org/icm4.0/sketches/cgHx2OeKd) | [Text Samples](https://drive.google.com/drive/folders/11CFgDQy2kaVU-VzTbNnmZjMqIVT1Im-m?usp=sharing)
+   - [Count Words](https://editor.p5js.org/icm4.0/sketches/-mE9aOLiU)
+
+* READ AND WATCH:
+   - Before you read: Spend some time looking at the Random Word Scramble](https://editor.p5js.org/icm4.0/sketches/cgHx2OeKd) and try and formulate your own theory about how to improve the algorithm to be better at generating "sensical" sequences of words.
+   - Read [Machines Beat Humans on a Reading Test. But Do They Understand?](https://docs.google.com/document/d/18uBTpWsFT22fkcXlItcxg3Sl0LXz4ueNOGfVZV2gCdI/edit?usp=sharing)
+      * What does it mean to understand something?
+         * Highlight 1 thing you understand.
+         * And 1 thing you don't understand. 
+         * Don't repeat what others have highlighted.
+
+   - Watch [Teachable Machine: Image Classification](https://www.youtube.com/watch?v=kwcillcWOg0)
+   - Extra: [Next Gen ml5 Examples](https://editor.p5js.org/ml5/collections/pUzWMkdmE) | [Documentation](https://github.com/ml5js/ml5-next-gen/blob/main/documentation.md)
+
+* ADDITIONAL RESOURCES
+   * [Comparative word frequency analysis to find unique keywords.](https://github.com/ITPNYU/ICM-2024-Media/blob/master/weeks/05_text.md#going-further)
+   * [Tutorials on how to get data from web services.](https://github.com/ITPNYU/ICM-2024-Media/blob/master/weeks/06_data.md#data-apis-and-json)
+
+* DO:
+   - [Complete this Worksheet](https://docs.google.com/document/d/1ipGy83BkqAOTxcIuHgeNcuZ1dwPcgGT0/edit?usp=sharing&ouid=110035045052208042001&rtpof=true&sd=true)
+   - Start gathering questions, code samples and source material (images, sounds, colors, text) for your final project.
+
+* FINAL PROJECT:
+  - You will have two weeks to work on it. The first week I will expect you to hand in a description of what you are going to do and some code that demonstrates some progress on the project.  It is OK if you work with a partner, but I want you to document what you personally specifically worked on. It is also OK if you pair it with your PCom project.
+  - I will be expecting that the project demonstrates your knowledge of all of the basic topics that we covered in the first 7 weeks. p5 functionality, variables, conditional statements, loops, functions, objects & classes and arrays. I really don't want people to use ChatGPT or AI code generation. The code should come from you and you should understand everything. If you use techniques that go beyond what I specifically taught, you should describe the techniques in your documentation and discuss how you learned about the techniques.
+  - Projects can be anything. They can be a game, artwork, data visualization, sound sketch, installation, etc. It should make up a combination of a couple of topics that we learn in the final 7 weeks of ICM.... i.e. Pixels, Sound, Body Capture, Games, etc.  Would be great if whatever you create you enter into the Winter Show!!! 
+
+***
+
+
 ## Week 11
 * RESOURCES FROM CLASS:
   - [P5 Play Notes](https://colonelpanix.notion.site/P5-Play-13b1fa2e49d98072b07debbbd8484ffc?pvs=4) 
