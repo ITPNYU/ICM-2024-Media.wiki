@@ -118,7 +118,9 @@ ICM Code 2024 Homework and Class Review - David Stein
 * Han & Rajeshwari -- [Blog](https://hushed-wednesday-c70.notion.site/Week-11-1420cee77fe580649f5bf7da355648d9?pvs=4), [Melody](https://editor.p5js.org/HanBao/sketches/i4NnpdUIy)
 * Keyi -- [Instrument](https://editor.p5js.org/kd3262/sketches/C9LH2SYLQ)
 * Olivia & Michael -- [RUdaft?](https://editor.p5js.org/oliviaemlee/sketches/F0KI4rxeMH), [week11](https://docblog-olee.glitch.me/icm/week11/)
+* Yao & Laurel ---[Code](https://editor.p5js.org/yaoooo11/sketches/YU1598D91), [Blog](https://rose-sandalwood-9a8.notion.site/Final-project-Yao-Laurel-13cc4e898147804a9806c7e4c468c0f6?pvs=4)
 ***
+
 
 
 ## Week 10
