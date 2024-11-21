@@ -369,7 +369,7 @@ from Ellen (mostly).
 
 - [Text Syllabus resources](https://github.com/ITPNYU/ICM-2024-Media/blob/master/weeks/05_text.md)
 - p5 examples
-  - [text points perlin noise](https://editor.p5js.org/jht1493/sketches/FoN8-xraX)
+  - [text points perlin noise](https://editor.p5js.org/jht9629-nyu/sketches/ayJgJmo1h)
   - [Array vs string](https://editor.p5js.org/enickles/sketches/cS1z6I_iv)
   - [Dancing characters](https://editor.p5js.org/enickles/sketches/C0VBch8Hr)
   - [Random story starters](https://editor.p5js.org/enickles/sketches/Y3GIzQA1e)
