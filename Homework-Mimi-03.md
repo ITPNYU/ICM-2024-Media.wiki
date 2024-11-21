@@ -44,6 +44,7 @@
   * Joe + Amanda - [Flavor of sounds](https://editor.p5js.org/JK-Amanda-Goo/sketches/Ngf6urmBP), [Amanda's blog](https://persistent-verbena-276.notion.site/Flavors-of-sound-145921b65a5180fbbf7dc3cb101bc3e9?pvs=73)
   * Haoren + Noah - [Noah's Blog](https://noahdorazio.notion.site/Sound-Project-1451cea3fe1280519489e549be1f5344?pvs=4), [Synthesized Nightscape](https://editor.p5js.org/hz2315/sketches/1XPjzlgeO)
 ***
+  * Queenie + Fatma - [Fatma's Blog](https://fatma-alhashimi.notion.site/WEEK-11-145f33b2174d80a0ba87da5bdbf60037?pvs=4), [Trying to Synth but it ain't synthing](https://editor.p5js.org/qh-archives/sketches/ApC7S1FVK)
 
 ## Week 10
 * RESOURCES FROM CLASS:
