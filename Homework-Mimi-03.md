@@ -38,6 +38,7 @@
   * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code)
   * Devan + Taigen -- [Taigen's Blog](https://slash-emu-5ca.notion.site/Week-11-Algorithmic-sound-composition-144154fb8e5780cfa926ec3e7a25c330), [Devan's Blog](https://devankws.notion.site/a-very-good-place-to-start-week-11-1409b2008339807593c8c52ca56ea986), [Composition](https://editor.p5js.org/Taigen2457/sketches/XkhhgVXxX)
   * Sana + Ender - [Sana's Blog](https://saalimohamed17.wixsite.com/portfolio/post/sound-journey), [Polyrhythmic Birds with Piano](https://editor.p5js.org/saalimoo/sketches/hzDYDrEfx)
+  * B + Mark - [Lawful Freestyler](https://editor.p5js.org/mc5859/sketches/AfvOOSCju), [Mark's Blog](https://lush-drop-67e.notion.site/ICM-W11-Lab-1426bb0c05a5803a9143e677382d7502), 
 
 ***
 
