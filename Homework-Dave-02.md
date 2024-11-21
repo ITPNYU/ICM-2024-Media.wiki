@@ -119,7 +119,8 @@ ICM Code 2024 Homework and Class Review - David Stein
 * Keyi -- [Instrument](https://editor.p5js.org/kd3262/sketches/C9LH2SYLQ)
 * Olivia & Michael -- [RUdaft?](https://editor.p5js.org/oliviaemlee/sketches/F0KI4rxeMH), [week11](https://docblog-olee.glitch.me/icm/week11/)
 * Yao & Laurel ---[Code](https://editor.p5js.org/yaoooo11/sketches/YU1598D91), [Blog](https://rose-sandalwood-9a8.notion.site/Final-project-Yao-Laurel-13cc4e898147804a9806c7e4c468c0f6?pvs=4)
-***
+* Vivian(Out of town for family business) --- [ttap_draft] (https://editor.p5js.org/Ayanoriri/sketches/PoQ9Y95m8), [ttap_musicvisual](https://editor.p5js.org/Ayanoriri/sketches/oNBPaC1H4)
+**
 
 
 
