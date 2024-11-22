@@ -9,7 +9,7 @@
    - [Count Words](https://editor.p5js.org/icm4.0/sketches/-mE9aOLiU)
 
 * READ AND WATCH:
-   - Before you read: Spend some time looking at the Random Word Scramble](https://editor.p5js.org/icm4.0/sketches/cgHx2OeKd) and try and formulate your own theory about how to improve the algorithm to be better at generating "sensical" sequences of words.
+   - Before you read: Spend some time looking at the [Random Word Scramble](https://editor.p5js.org/icm4.0/sketches/cgHx2OeKd) and try and formulate your own theory about how to improve the algorithm to be better at generating "sensical" sequences of words.
    - Read [Machines Beat Humans on a Reading Test. But Do They Understand?](https://docs.google.com/document/d/18uBTpWsFT22fkcXlItcxg3Sl0LXz4ueNOGfVZV2gCdI/edit?usp=sharing)
       * What does it mean to understand something?
          * Highlight 1 thing you understand.
