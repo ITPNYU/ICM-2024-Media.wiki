@@ -31,7 +31,7 @@
    - [3 Tutorial Videos for Text Manipulation](https://github.com/ITPNYU/ICM-2024-Media/blob/master/weeks/05_text.md#tutorials)
 
 ### Homework Links
-   * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code)
+   * Sammy & Rachel -- [Mechanical Orchestra](https://editor.p5js.org/so939/full/ad1tJufL8)
 
 
 
