@@ -36,6 +36,7 @@
 
    - Billy & Ray -- [Synthxiety](https://editor.p5js.org/RayRayRule/sketches/7uxr9aET8) | [Blog](https://billybil30itpday.notion.site/Week-11-of-ICM-14aedbdaee02800c877ad226d6837d6d?pvs=4)
    - Julia & Jin [Aaah](https://editor.p5js.org/jdx7635/sketches/cz3LgScX9)| [Blog](https://www.notion.so/ICM-adb55c297b2e475cbf21267229297119?pvs=4)
+- Alyssa & Ian [Algorithmic House Music](https://editor.p5js.org/alyssakalbus/sketches/mXYsxCyEu), [Blog](https://alyssaitp.wordpress.com/2024/11/26/icm-week-10-11-sound/)
 
 
 ## Week 10: Sound I
