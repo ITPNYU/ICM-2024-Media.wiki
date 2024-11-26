@@ -9,7 +9,7 @@
    - [Teachable Machine](https://teachablemachine.withgoogle.com/)
  
 * DO: 
-   - Your final presentation! You can take something you did earlier this semester and expand it. You can scratch a new itch. You can make a Frankenstein project by combining earlier code. And yes you can present the coding portion of your PComp final so long as you can speak to how you applied _**computational thinking**_ to shape the project. Remember it is still a 1-week assignment.
+   - Your final presentation! You can take something you did earlier this semester and expand it. You can scratch a new itch. You can make a Frankenstein project by combining earlier code. And yes you can present the coding portion of your PComp final so long as you can speak to how you applied _**computational thinking**_ to shape the project. What do you find interesting about what you did? How did coding it make it different than if you had just used software? (Remember it is still a 1-week assignment.)
    - Prepare (which means rehearse!) a 5 minute presentation to demonstrate what your project does that emphasizes its computational aspects. See instructions here: [How to create a first-person perspective demo of your project.](https://github.com/ITPNYU/ICM-2024-Media/wiki/How-to-create-a-first%E2%80%90person-perspective-demo-of-your-final)
    - Rehearse your presentation for someone who is not familiar with your project. This will help you pace it and also identify gaps in your presentation.
    - Post documentation in the form of a blog post. 
