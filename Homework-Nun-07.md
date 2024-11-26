@@ -24,7 +24,6 @@
    - [(extra) ml5.js LANDMARK DETECTION](https://thecodingtrain.com/tracks/ml5js-beginners-guide/ml5/7-bodypose/pose-detection)
 
 
-***
 ## Week 11: Sound II
 ### Resources from class:
 * [CLASS NOTES](https://icm-nun-f24.notion.site/Week-11-Notes-Sound-II-142d23c9b53b806aa413c7e55e14531c?pvs=4)  
