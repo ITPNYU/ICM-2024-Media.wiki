@@ -33,7 +33,8 @@
 ### Homework Links
    * Sammy & Rachel -- [Mechanical Orchestra](https://editor.p5js.org/so939/full/ad1tJufL8)
 * Julia -- [bitforest](https://editor.p5js.org/jmy-k/full/h5BuNdRP5), [blog](https://jmy-k.notion.site/Week-10-Song-13dbda527a5080fe8a78d8b283a44453?pvs=4)
-*Billy & Ray -- [Synthxiety](https://editor.p5js.org/RayRayRule/sketches/7uxr9aET8)
+
+*Billy & Ray -- [Synthxiety](https://editor.p5js.org/RayRayRule/sketches/7uxr9aET8) | [Blog](https://billybil30itpday.notion.site/Week-11-of-ICM-14aedbdaee02800c877ad226d6837d6d?pvs=4)
 
 
 ## Week 10: Sound I
