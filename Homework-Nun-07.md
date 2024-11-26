@@ -15,11 +15,13 @@
 * DO:
    - [Complete the last worksheet](https://docs.google.com/document/d/1Z_yuJqOB7bhOahjuAZsZ-Iyt88VUDKYn/edit?usp=sharing&ouid=102559464937393604018&rtpof=true&sd=true).
    - Start gathering questions, code samples and source material (images, sounds, colors, text) for your final project. 
-      - Your final presentation! You can take something you did earlier this semester and expand it. You can scratch a new itch. You can make a Frankenstein project by combining earlier code. And yes you can present the coding portion of your PComp final so long as you can speak to how you applied computational thinking to shape the project. Remember it is still a 1-week assignment.
+      - Your final project! You can take something you did earlier this semester and expand it. You can scratch a new itch. You can make a Frankenstein project by combining earlier code. And yes you can present the coding portion of your PComp final so long as you can speak to how you applied computational thinking to shape the project. Remember it is still a 1-week assignment.
 * WATCH:
    - [Tutorials on how to get data from web services](https://www.youtube.com/watch?v=rJaXOFfwGVw&list=PLRqwX-V7Uu6a-SQiI4RtIwuOrLJGnel0r) (90 minutes)
       - Watch 10.1-10.5 and 10.8-10.9
+      - [More resources](https://thecodingtrain.com/tracks/data-and-apis-in-javascript)
    - [Teachable Machine: Image Classification](https://www.youtube.com/watch?v=kwcillcWOg0) (20 minutes) 
+   - [(extra) ml5.js LANDMARK DETECTION](https://thecodingtrain.com/tracks/ml5js-beginners-guide/ml5/7-bodypose/pose-detection)
 
 
 ***
