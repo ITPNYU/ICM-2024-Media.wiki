@@ -14,7 +14,7 @@
 - [Week 9 • Nov 5 • Video and Pose Estimation](https://github.com/ITPNYU/ICM-2024-Media/wiki/Homework-Ellen-06#week-9--nov-5--video-and-pose-estimation)
 - [Week 10 • Nov 12 • Sound Synthesis](https://github.com/ITPNYU/ICM-2024-Media/wiki/Homework-Ellen-06#week-10--nov-12--sound-synthesis)
 - [Week 11 • Nov 19 • Data of Sound, Texts, APIs](https://github.com/ITPNYU/ICM-2024-Media/wiki/Homework-Ellen-06#week-11--nov-19--data-of-sound-text-apis)
-- Week 12 • Nov 26 • Final Project Proposals
+- [Week 12 • Nov 26 • Final Project Proposals](https://github.com/ITPNYU/ICM-2024-Media/wiki/Homework-Ellen-06#week-12--nov-26--final-project-proposals)
 - Week 13 • Dec 3 • Final Project User Testing
 - Week 14 • Dec 10 • Final Project Presentations
 
