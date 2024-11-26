@@ -887,3 +887,49 @@ Thanks to [IMA Intro to ML for the Arts (Fall
     illustrate what’s in your head(s), e.g. include some keywords, images, or
     embed video, etc. Everyone will have ~5 minutes each to share in our next
     class.
+
+## Week 12 • Nov 26 • Final Project Proposals
+
+### In class
+
+- Final project proposals
+- Discuss final project user testing
+
+### Assignment due at the start of next class
+
+- FINAL PROJECT PROTOTYPE
+  - PART 1 • Create a working prototype of your final project to user test in
+    class next week.
+    - If your project is screen-based, be prepared to share a live sketch,
+      full-screen if possible.
+    - If your project involves some type of physical interaction, ideally bring
+      it to class or show a short video (~2 min)
+  - PART 2 • Prepare for user testing
+    - Observing how others interact with your project is an incredibly valuable
+      part of the design process to understand what’s working (and not) in order
+      to improve the experience.
+    - Sometimes unexpected user behaviors and interaction outcomes provide
+      insights for developing projects in entirely new directions.
+    - User testing is not about getting everything perfect the first time! It’s
+      about **learning, iterating, and improving** based on these real-world insights.
+    - Consider the kind of feedback that will be most useful for your
+    project's development, and prepare at least two (2) open-ended, neutral
+    questions for your user testers that focus on specific aspects of your
+    project you're unsure of or wanting to know more about. This type of
+    question often leads to more genuine and useful feedback than "yes/no" or
+    leading questions. Some examples to consider:
+      - What do you think the main goal or message of this project is?
+      - Did anything surprise you about this interaction? Why?
+      - What did you think was the first step?
+      - Were there any parts of the experience/interaction where you felt stuck
+        or needed guidance?
+      - What emotions did you feel while interacting with this project?
+      - Did any specific part of the experience (visuals, sound, interaction)
+        evoke a particular reaction?
+      - Did any particular part of the project capture your attention or make
+        you curious? Why?
+      - Did you notice any parts that didn’t work the way you expected?
+      - Was there any point where you felt like you wanted to stop or didn’t
+        know what to do next?
+      - Is there anything you would want to add or change about how it functions?
+  - Submit on [our homework form](https://forms.gle/6W29Go6EjeHbt8vC8).
