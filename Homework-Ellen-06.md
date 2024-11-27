@@ -895,6 +895,37 @@ Thanks to [IMA Intro to ML for the Arts (Fall
 - Final project proposals
 - Discuss final project user testing
 
+### Resources
+
+#### Work locally with Visual Studio Code (VS Code)
+
+  - All uploaded media files to the p5 web editor, must be < 5MB
+  - For working with media files that are > 5MB, use a local text editor. There
+    are many options! VS Code provides several p5 add-ons to get started
+    quickly.
+  - PART 1: Set up VS Code
+    1. Download and install [VS Code](https://code.visualstudio.com/download)
+       (not the full Visual Studio suite)
+    2. Once installed, click on the Extensions icon from the left sidebar menu
+       and search for: p5.vscode by Sam Lavigne
+  - PART 2: Create a p5 project
+    1. Open the Command Palette (with command-shift-p on Mac, or ctrl-shift-p on
+       Windows) and then start typing and select "Create p5.js Project".
+    2. Select “New Folder” to create a folder in which to put your project’s
+       files, and then click, “Open”
+    3. Drag your media files into your new project folder.
+    4. Start coding on the sketch.js file. Make sure to save as you go!
+    5. Click "Go Live" in the bottom status bar to open your sketch in a
+       browser. If you don’t see “Go Live”, click on the port number (something
+       like Port : 5500) to dispose of the local server on your computer, and
+       then start a new one by clicking “Go Live”. A browser window should open
+       with your project.
+    6. Return to VS Code to change code. Save the file before reloading the
+       browser window to see the updates.
+    7. Open your browser’s Console to see any error messages:
+        - Chrome: View > Developer > JavaScript Console
+        - Firefox: Tools > Browser Tools > Web Developer Tools > “Console” tab
+
 ### Assignment due at the start of next class
 
 - FINAL PROJECT PROTOTYPE
