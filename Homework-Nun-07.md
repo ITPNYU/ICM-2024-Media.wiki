@@ -67,7 +67,7 @@
    - Billy & Ray -- [Synthxiety](https://editor.p5js.org/RayRayRule/sketches/7uxr9aET8) | [Blog](https://billybil30itpday.notion.site/Week-11-of-ICM-14aedbdaee02800c877ad226d6837d6d?pvs=4)
    - Julia & Jin [Aaah](https://editor.p5js.org/jdx7635/sketches/cz3LgScX9)| [Blog](https://www.notion.so/ICM-adb55c297b2e475cbf21267229297119?pvs=4)
 - Alyssa & Ian [Algorithmic House Music](https://editor.p5js.org/alyssakalbus/sketches/mXYsxCyEu), [Blog](https://alyssaitp.wordpress.com/2024/11/26/icm-week-10-11-sound/)
-- Yilin & Sofia [Rhythm in Pose](https://editor.p5js.org/spss-ssps/full/iHOznQ0ak), [blog](https://vigorous-azimuth-27b.notion.site/Rhythm-in-Pose-sound-project-13747fd14f48807aa260f6cda9bef5b6?pvs=4)
+- Yilin & Sofia [Rhythm in Pose](https://editor.p5js.org/spss-ssps/full/iHOznQ0ak), [ver2 .2] (https://editor.p5js.org/yy4724/sketches/SIuYHqBYo),[blog](https://vigorous-azimuth-27b.notion.site/Rhythm-in-Pose-sound-project-13747fd14f48807aa260f6cda9bef5b6?pvs=4)
 
 ## Week 10: Sound I
 ### Resources from class:
