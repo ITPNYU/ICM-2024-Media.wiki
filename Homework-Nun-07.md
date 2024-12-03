@@ -4,11 +4,22 @@
 
 | Class notes |
 |---------|
-| - [Week 1 Notes: Drawing](https://www.notion.so/icm-nun-f24/Week-1-Notes-Drawing-c2d421ba4dc54652bb590d04a0f8b960?pvs=4)<br>- [Week 2 Notes: Animation](https://www.notion.so/icm-nun-f24/Week-2-Notes-Animation-d9599ed280724cd3a34331b568fb933e?pvs=4)<br>- [Week 3 Notes: Conditional Logic](https://www.notion.so/icm-nun-f24/Week-3-Notes-Conditional-Logic-104d23c9b53b807a94ffd2c1705cdafb?pvs=4)<br>- [Week 4 Notes: Loops](https://www.notion.so/icm-nun-f24/Week-4-Notes-Loops-105d23c9b53b806eb7ffc4c5d0df81d7?pvs=4)<br>- [Week 5 Notes: Functions](https://www.notion.so/icm-nun-f24/Week-5-Notes-Functions-10ed23c9b53b803ab723f0d3dc12ed8d?pvs=4)<br>- [Week 6 Notes: Arrays and Objects](https://www.notion.so/icm-nun-f24/Week-6-Notes-Arrays-and-Objects-119d23c9b53b80a0b2b4ff0a8150afb0?pvs=4)<br>- [Week 7 Notes: HTML / CSS / DOM](https://www.notion.so/icm-nun-f24/Week-7-Notes-HTML-CSS-DOM-127d23c9b53b80158dd5d4845149fbb8?pvs=4)<br>- [Week 8 Notes: Images and Videos](https://www.notion.so/icm-nun-f24/Week-8-Notes-Images-and-Videos-127d23c9b53b80a9a6d8f5d5f0e65540?pvs=4)<br>- [Week 9 Notes: Pixels](https://www.notion.so/icm-nun-f24/Week-9-Notes-Pixels-127d23c9b53b80ac9c22ecccb57cad08?pvs=4)<br>- [Week 10 Notes: Sound I](https://icm-nun-f24.notion.site/Week-10-Notes-Sound-I-13bd23c9b53b80548c36e62e40fae22b?pvs=4)<br>- [Week 11 Notes: Sound II](https://icm-nun-f24.notion.site/Week-11-Notes-Sound-II-142d23c9b53b806aa413c7e55e14531c?pvs=4)<br>- [Week 12 Notes: Text and Type](https://icm-nun-f24.notion.site/Week-12-Notes-Text-and-Type-149d23c9b53b80c18d3cd8607d5f8085?pvs=4)<br>|
-
+| - [Week 7 Notes: HTML / CSS / DOM](https://www.notion.so/icm-nun-f24/Week-7-Notes-HTML-CSS-DOM-127d23c9b53b80158dd5d4845149fbb8?pvs=4)<br>- [Week 8 Notes: Images and Videos](https://www.notion.so/icm-nun-f24/Week-8-Notes-Images-and-Videos-127d23c9b53b80a9a6d8f5d5f0e65540?pvs=4)<br>- [Week 9 Notes: Pixels](https://www.notion.so/icm-nun-f24/Week-9-Notes-Pixels-127d23c9b53b80ac9c22ecccb57cad08?pvs=4)<br>- [Week 10 Notes: Sound I](https://icm-nun-f24.notion.site/Week-10-Notes-Sound-I-13bd23c9b53b80548c36e62e40fae22b?pvs=4)<br>- [Week 11 Notes: Sound II](https://icm-nun-f24.notion.site/Week-11-Notes-Sound-II-142d23c9b53b806aa413c7e55e14531c?pvs=4)<br>- [Week 12 Notes: Text and Type](https://icm-nun-f24.notion.site/Week-12-Notes-Text-and-Type-149d23c9b53b80c18d3cd8607d5f8085?pvs=4)<br>- [Week 13 Notes: Text and Data](https://icm-nun-f24.notion.site/Week-13-Text-and-Data-149d23c9b53b80e8ad25e01ec2be2c87?pvs=4)<br>|
+***
+## Week 13: Text and Data
+### Resources from class:
+* [CLASS NOTES](https://icm-nun-f24.notion.site/Week-13-Text-and-Data-149d23c9b53b80e8ad25e01ec2be2c87?pvs=4)  
+### Assignment:
+* DO:
+   - Your final project! You can take something you did earlier this semester and expand it. You can scratch a new itch. You can make a Frankenstein project by combining earlier code. And yes you can present the coding portion of your PComp final so long as you can speak to how you applied _**computational thinking**_ to shape the project. What do you find interesting about what you did? How did coding it make it different than if you had just used software? (Remember it is still a 1-week assignment.)
+   - Prepare (which means rehearse!) a 5 minute presentation to demonstrate what your project does that emphasizes its computational aspects. See instructions here: [How to create a first-person perspective demo of your project.](https://github.com/ITPNYU/ICM-2024-Media/wiki/How-to-create-a-first%E2%80%90person-perspective-demo-of-your-final)
+   - Rehearse your presentation for someone who is not familiar with your project. This will help you pace it and also identify gaps in your presentation.
+   - Post documentation in the form of a blog post. 
+      - Address the questions / requirements outlined in the [How-to instructions](https://github.com/ITPNYU/ICM-2023-Media/wiki/How-to-create-a-first%E2%80%90person-perspective-demo-of-your-final).
+      - If your project was a collaboration, explain what part you did.
 
 ***
-## Week 11: Text and Type
+## Week 12: Text and Type
 ### Resources from class:
 * [CLASS NOTES](https://icm-nun-f24.notion.site/Week-12-Notes-Text-and-Type-149d23c9b53b80c18d3cd8607d5f8085?pvs=4)  
 ### Assignment:
