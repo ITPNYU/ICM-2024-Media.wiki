@@ -964,3 +964,54 @@ Thanks to [IMA Intro to ML for the Arts (Fall
         know what to do next?
       - Is there anything you would want to add or change about how it functions?
   - Submit on [our homework form](https://forms.gle/6W29Go6EjeHbt8vC8).
+
+## Week 13 • Dec 3 • Final Project User Testing
+
+### In class
+
+- Final project presentation
+- User testing
+- Discuss next week
+
+### Assignment due at the start of next class
+
+- FINAL PROJECT
+  - PART 1 • Complete your final project.
+  - PART 2 • Write your final project documentation in the form of a blog post
+    (or Notion, Google Doc, etc.). It's up to you to figure out how to best
+    document your project. Here are some guidelines if you aren't sure what to
+    include:
+    - Title and a brief written description
+    - Visual documentation such as a sketch running online, images, video, etc.
+    - References such as links to related projects, code samples, etc.
+    - What were some of the successes and challenges? What did you learn?
+    - How do you feel about WHY you want to use code in your work now compared
+      with the beginning of the semester?
+    - If you are struggling with your project and can't get things to work, you
+      should feel free to put your energy into writing about what didn't work
+      (and vent any frustrations).
+    - Describe next steps to further develop the project.
+    - If the project is a collaboration, each person needs to contribute code
+      and submit a post documenting their contributions., to the project.
+    - Be sure to [cite the
+      sources](https://github.com/ITPNYU/ICM-2024-Media#statement-of-academic-integrity)
+      of any material / code you use with the exception of examples provided by
+      the instructors or demonstrated for the course.
+    - Submit on [our homework form](https://forms.gle/6W29Go6EjeHbt8vC8).
+  - PART 3 • Prepare a ~5 minute presentation to demonstrate what your project
+    does that emphasizes its computational aspects. Feel free to include any
+    questions to direct feedback after your presentation. 
+    - See these tips on [how to create a first‐person perspective demo of your final](https://github.com/ITPNYU/ICM-2024-Media/wiki/How-to-create-a-first%E2%80%90person-perspective-demo-of-your-final) from Mimi Yin.
+    - If your project is interactive, be prepared to share a live sketch online.
+      Aim to share a project running in full-screen mode.
+    - If your project involves physical interaction, as a backup, prepare a
+      short video (~2 min) of the experience.
+
+
+## Week 14 • Dec 10 • Final Project Presentations
+
+### In class
+
+- Welcome and general notes
+- Final project presentations 🙌
+- Course evaluation
