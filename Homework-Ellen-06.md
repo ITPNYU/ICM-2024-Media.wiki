@@ -16,7 +16,7 @@
 - [Week 11 • Nov 19 • Data of Sound, Texts, APIs](https://github.com/ITPNYU/ICM-2024-Media/wiki/Homework-Ellen-06#week-11--nov-19--data-of-sound-text-apis)
 - [Week 12 • Nov 26 • Final Project Proposals](https://github.com/ITPNYU/ICM-2024-Media/wiki/Homework-Ellen-06#week-12--nov-26--final-project-proposals)
 - [Week 13 • Dec 3 • Final Project User Testing](https://github.com/ITPNYU/ICM-2024-Media/wiki/Homework-Ellen-06#week-13--dec-3--final-project-user-testing)
-- Week 14 • Dec 10 • Final Project Presentations
+- [Week 14 • Dec 10 • Final Project Presentations](https://github.com/ITPNYU/ICM-2024-Media/wiki/Homework-Ellen-06#week-14--dec-10--final-project-presentations)
 
 ## About Our Section
 
