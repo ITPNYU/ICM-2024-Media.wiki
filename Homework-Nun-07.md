@@ -18,7 +18,6 @@
       - Address the questions / requirements outlined in the [How-to instructions](https://github.com/ITPNYU/ICM-2023-Media/wiki/How-to-create-a-first%E2%80%90person-perspective-demo-of-your-final).
       - If your project was a collaboration, explain what part you did.
 
-***
 ## Week 12: Text and Type
 ### Resources from class:
 * [CLASS NOTES](https://icm-nun-f24.notion.site/Week-12-Notes-Text-and-Type-149d23c9b53b80c18d3cd8607d5f8085?pvs=4)  
