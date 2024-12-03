@@ -19,6 +19,8 @@
    - Post documentation in the form of a blog post. 
       - Address the questions / requirements outlined in the [How-to instructions](https://github.com/ITPNYU/ICM-2023-Media/wiki/How-to-create-a-first%E2%80%90person-perspective-demo-of-your-final).
       - If your project was a collaboration, explain what part you did.
+### Homework Links
+   * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code)
 
 ## Week 12: Text and Type
 ### Resources from class:
