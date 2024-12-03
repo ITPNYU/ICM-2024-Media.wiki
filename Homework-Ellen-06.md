@@ -969,7 +969,6 @@ Thanks to [IMA Intro to ML for the Arts (Fall
 
 ### In class
 
-- Final project presentation
 - User testing
 - Discuss next week
 
