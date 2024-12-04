@@ -31,7 +31,7 @@
    * Chris Toh -- [Blog Post](https://cautious-pine-5c5.notion.site/ICM-Week-12-Final-152641f8a5e680078377e0103256b9e8?pvs=4), [Big Bad Wolf](https://editor.p5js.org/Chris-ITP/sketches/Nw9yGUEbH)
    * Amelia Yang -- [Constellation](https://editor.p5js.org/Amelia_Yang/sketches/YWqqrSRNR)
    * Jinnie Shim -- [Blog Post](https://berry-forest-8c7.notion.site/ICM-Final-152e8d2bab5d80f7b6b6d73f708c1818?pvs=4),[circle webcam](https://editor.p5js.org/jinnie75/sketches/5qBu9rTgx)
-
+   * Jiyou Park -- [Cute be SPECIAL](https://editor.p5js.org/jp7469/sketches/ttWA3nzc5)
 **
 
 ## Week 12
