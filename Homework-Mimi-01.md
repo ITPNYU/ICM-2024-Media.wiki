@@ -18,7 +18,7 @@
 
 #### Homework Links
    * Marven Ma -- [The blog](https://www.notion.so/marvenma/Final-14fffbdcf8ce80bb9b8afa822dba9a88), [Harmonic spiral](https://editor.p5js.org/MarvenMa/sketches/hjX67SevB)
-   * Luna Park -- [The blog](https://www.notion.so/Final-152ba5a31b1680f2b894ffcd8bd2a4a2), [Kaleidoscope with Pixel Manipulation](https://editor.p5js.org/LUNAPARK1/sketches/urc77POG-)
+   * Luna Park -- [Blog](https://www.notion.so/Final-152ba5a31b1680f2b894ffcd8bd2a4a2), [Kaleidoscope with Pixel Manipulation](https://editor.p5js.org/LUNAPARK1/sketches/urc77POG-)
 
 ***
 
