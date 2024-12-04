@@ -20,6 +20,7 @@
    * Marven Ma -- [The blog](https://www.notion.so/marvenma/Final-14fffbdcf8ce80bb9b8afa822dba9a88), [Harmonic spiral](https://editor.p5js.org/MarvenMa/sketches/hjX67SevB)
    * Luna Park -- [Blog](https://www.notion.so/Final-152ba5a31b1680f2b894ffcd8bd2a4a2), [Kaleidoscope with Pixel Manipulation](https://editor.p5js.org/LUNAPARK1/sketches/urc77POG-)
    * Will Xuan -- [BLOG](https://060047.cargo.site/week13icm), [STAY QUIET](https://editor.p5js.org/willxuan99/sketches/pcWcngtUB)
+   * DJ Kim -- [PRESENTATION](https://docs.google.com/presentation/d/1VSmxn2sfg4uzNDmwmBzXLIdKydLm0YHcFP_k_B9yEDQ/edit?usp=sharing), [SYNTHETIC LIVE STREAM !](https://editor.p5js.org/fl4me.boi/sketches/ggjj1toxT)
 ***
 
 ## Week 12
