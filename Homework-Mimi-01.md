@@ -26,7 +26,7 @@
    * Audrey Oh -- [Blog Post](https://www.notion.so/Final-Week-Assignment-15250145f384809eb2aad77e181fac6e?pvs=4), [Tracking Judy](https://editor.p5js.org/AudreyDahyungOh/sketches/CteiLn6iI)
    * Alanna Okun -- [Blog Post](https://alannaokun.notion.site/Computational-Media-Week-13-Final-14ce331480c0806891e1ccc8dbceaeff), [Colorwork Pixel Chart Processor](https://editor.p5js.org/alannabean/sketches/Jqcy7XKwo)
    * Robert Meares -- [Particles](https://editor.p5js.org/rmm10105/sketches/AmphyLOkl)
-   * Ranjani --[Touch Grass](https://editor.p5js.org/ranjanir/full/0ClColwvG), [BlogPost](https://ranjanir.notion.site/Week-13-ICM-Finals-152a0a665b03805092a5f00f2c970ff1?pvs=4), [Presentation (https://docs.google.com/presentation/d/1oRc031j0ZCfNB48EWXF0fAPZNCwCeiZGhvGLfcCJpBM/edit?usp=sharing)
+   * Ranjani --[Touch Grass](https://editor.p5js.org/ranjanir/full/0ClColwvG), [BlogPost](https://ranjanir.notion.site/Week-13-ICM-Finals-152a0a665b03805092a5f00f2c970ff1?pvs=4),[Presentation(https://docs.google.com/presentation/d/1oRc031j0ZCfNB48EWXF0fAPZNCwCeiZGhvGLfcCJpBM/edit?usp=sharing)
 **
 
 ## Week 12
