@@ -30,7 +30,7 @@
    * Ranjani --[Touch Grass](https://editor.p5js.org/ranjanir/full/0ClColwvG), [BlogPost](https://ranjanir.notion.site/Week-13-ICM-Finals-152a0a665b03805092a5f00f2c970ff1?pvs=4),[Presentation](https://docs.google.com/presentation/d/1oRc031j0ZCfNB48EWXF0fAPZNCwCeiZGhvGLfcCJpBM/edit?usp=sharing)
    * Chris Toh -- [Blog Post](https://cautious-pine-5c5.notion.site/ICM-Week-12-Final-152641f8a5e680078377e0103256b9e8?pvs=4), [Big Bad Wolf](https://editor.p5js.org/Chris-ITP/sketches/Nw9yGUEbH)
    * Amelia Yang -- [Constellation](https://editor.p5js.org/Amelia_Yang/sketches/YWqqrSRNR)
-   * Jinnie Shim -- [Blog Post](https://berry-forest-8c7.notion.site/ICM-Final-152e8d2bab5d80f7b6b6d73f708c1818?pvs=4)[circle webcam](https://editor.p5js.org/jinnie75/sketches/5qBu9rTgx)
+   * Jinnie Shim -- [Blog Post](https://berry-forest-8c7.notion.site/ICM-Final-152e8d2bab5d80f7b6b6d73f708c1818?pvs=4),[circle webcam](https://editor.p5js.org/jinnie75/sketches/5qBu9rTgx)
 
 **
 
