@@ -21,6 +21,7 @@
    * Luna Park -- [Blog](https://www.notion.so/Final-152ba5a31b1680f2b894ffcd8bd2a4a2), [Kaleidoscope with Pixel Manipulation](https://editor.p5js.org/LUNAPARK1/sketches/urc77POG-)
    * Will Xuan -- [BLOG](https://060047.cargo.site/week13icm), [STAY QUIET](https://editor.p5js.org/willxuan99/sketches/pcWcngtUB)
    * DJ Kim -- [PRESENTATION](https://docs.google.com/presentation/d/1VSmxn2sfg4uzNDmwmBzXLIdKydLm0YHcFP_k_B9yEDQ/edit?usp=sharing), [SYNTHETIC LIVE STREAM !](https://editor.p5js.org/fl4me.boi/sketches/ggjj1toxT)
+   * Yafira Martinez -- [cosmic sound garden](https://editor.p5js.org/electrocute/sketches/qy9faUpNW), [blog post](https://electrocuteitp.wordpress.com/2024/12/04/cosmic_sound_garden-exe/)
 ***
 
 ## Week 12
