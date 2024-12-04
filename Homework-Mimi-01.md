@@ -17,7 +17,7 @@
       - If your project was a collaboration, explain what part you did.
 
 #### Homework Links
-   * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code)
+   * Marven Ma -- [The blog](https://www.notion.so/marvenma/Final-14fffbdcf8ce80bb9b8afa822dba9a88), [Harmonic spiral](https://editor.p5js.org/MarvenMa/sketches/hjX67SevB)
 
 ***
 
