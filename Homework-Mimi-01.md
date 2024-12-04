@@ -22,6 +22,7 @@
    * Will Xuan -- [BLOG](https://060047.cargo.site/week13icm), [STAY QUIET](https://editor.p5js.org/willxuan99/sketches/pcWcngtUB)
    * DJ Kim -- [PRESENTATION](https://docs.google.com/presentation/d/1VSmxn2sfg4uzNDmwmBzXLIdKydLm0YHcFP_k_B9yEDQ/edit?usp=sharing), [SYNTHETIC LIVE STREAM !](https://editor.p5js.org/fl4me.boi/sketches/ggjj1toxT)
    * Yafira Martinez -- [cosmic sound garden](https://editor.p5js.org/electrocute/sketches/qy9faUpNW), [blog post](https://electrocuteitp.wordpress.com/2024/12/04/cosmic_sound_garden-exe/)
+   * Ping Lin -- [Blog Post ](https://natural-origami-7df.notion.site/Finals-152e2a209705809cbda5f305249d272c?pvs=4), [Moving Sound ](https://editor.p5js.org/pinglin/sketches/Tfr_ZcTQw)
 ***
 
 ## Week 12
