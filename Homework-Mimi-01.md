@@ -24,6 +24,7 @@
    * Yafira Martinez -- [cosmic sound garden](https://editor.p5js.org/electrocute/sketches/qy9faUpNW), [blog post](https://electrocuteitp.wordpress.com/2024/12/04/cosmic_sound_garden-exe/)
    * Ping Lin -- [Blog Post ](https://natural-origami-7df.notion.site/Finals-152e2a209705809cbda5f305249d272c?pvs=4), [Moving Sound ](https://editor.p5js.org/pinglin/sketches/Tfr_ZcTQw)
    * Audrey Oh -- [Blog Post](https://www.notion.so/Final-Week-Assignment-15250145f384809eb2aad77e181fac6e?pvs=4), [Tracking Judy](https://editor.p5js.org/AudreyDahyungOh/sketches/CteiLn6iI)
+   * Alanna Okun -- [Blog Post](https://alannaokun.notion.site/Computational-Media-Week-13-Final-14ce331480c0806891e1ccc8dbceaeff), [Colorwork Pixel Chart Processor](https://editor.p5js.org/alannabean/sketches/Jqcy7XKwo)
 **
 
 ## Week 12
