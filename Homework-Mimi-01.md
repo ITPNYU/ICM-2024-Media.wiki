@@ -32,7 +32,7 @@
    * Amelia Yang -- [Constellation](https://editor.p5js.org/Amelia_Yang/sketches/YWqqrSRNR)
    * Jinnie Shim -- [Blog Post](https://berry-forest-8c7.notion.site/ICM-Final-152e8d2bab5d80f7b6b6d73f708c1818?pvs=4),[circle webcam](https://editor.p5js.org/jinnie75/sketches/5qBu9rTgx)
    * Jiyou Park -- [Cute be SPECIAL](https://editor.p5js.org/jp7469/sketches/ttWA3nzc5)
-**
+
 
 ## Week 12
 
