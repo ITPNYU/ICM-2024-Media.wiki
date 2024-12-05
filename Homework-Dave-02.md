@@ -73,6 +73,7 @@ ICM Code 2024 Homework and Class Review - David Stein
 * Rajeshwari Kotwal - [FINAL PROJECT PROPOSAL](https://www.notion.so/WEEK-13-15256ea68e8580a2918bc74bd9b1d96b), [CODE](https://editor.p5js.org/RajKotwal/sketches/QQVBJgYDR)
 * Olivia Lee -- [TinyDesk VJ](https://docblog-olee.glitch.me/projects/tinydeskVJ/),[videoKill - fin](https://editor.p5js.org/oliviaemlee/sketches/e5eQotsBQ)
  * Jenn Choi -- [ICM FINAL BLOG](https://jennwchoiblog.cargo.site/feed#intro-to-comp-media-1), [ICM FINAL CODE V1]()
+* Yao Zhang & Laurel Fang --[Blog](https://rose-sandalwood-9a8.notion.site/Final-project-Yao-Laurel-13cc4e898147804a9806c7e4c468c0f6?pvs=4), [Code](https://editor.p5js.org/yaoooo11/sketches/85EFE1yaI)
 ***
 
 
