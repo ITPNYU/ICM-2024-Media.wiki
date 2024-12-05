@@ -53,6 +53,7 @@ ICM Code 2024 Homework and Class Review - David Stein
    * tina yu -- [ICM FINAL BLOG](https://tinayuitp.notion.site/final-project-14aa418032fc80ad83faf7d3ce392307?pvs=4), [ICM FINAL CODE V1](https://editor.p5js.org/tinaaayu/sketches/XV-2VyZZX)
 * Junqi -- [Final Progress Blog](https://fuzzy-mask-71e.notion.site/Intro-to-Comp-Media-6fc8064ff5674186967266ebe722e216?pvs=4), [Final Progress Code](https://editor.p5js.org/JaceyLynn/sketches/lr0xg8dzY)
 * Keyi -- [Final Progress](https://editor.p5js.org/kd3262/sketches/GuMD8DPqQ)
+* Han Bao -- [Final Project Blog](https://hushed-wednesday-c70.notion.site/Final-Project-1400cee77fe580c0a019c5b70e08ec4d?pvs=4)
 ***
 
 
