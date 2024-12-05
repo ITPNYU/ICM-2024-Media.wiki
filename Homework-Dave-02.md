@@ -71,6 +71,7 @@ ICM Code 2024 Homework and Class Review - David Stein
 * Siming Lu -- [Final Project](https://siminglu.notion.site/Final-Project-12-5-updated-13c02d2708ba8037b5d7d6c1acb420b9?pvs=4)
 * Michael Culleton -- [Final](https://miro.com/app/board/uXjVKikLceg=/?share_link_id=136791768248), [Ripple Audio Visuals](https://editor.p5js.org/glaseagle/sketches/hmCIhxhsJ)
 * Rajeshwari Kotwal - [FINAL PROJECT PROPOSAL](https://www.notion.so/WEEK-13-15256ea68e8580a2918bc74bd9b1d96b), [CODE](https://editor.p5js.org/RajKotwal/sketches/QQVBJgYDR)
+* Olivia Lee -- [TinyDesk VJ](https://docblog-olee.glitch.me/projects/tinydeskVJ/),[videoKill - fin](https://editor.p5js.org/oliviaemlee/sketches/e5eQotsBQ)
 ***
 
 
