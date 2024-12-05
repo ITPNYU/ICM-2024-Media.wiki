@@ -13,6 +13,20 @@ The following is an overview of how we will be spending class time over the next
 
 ICM Code 2024 Homework and Class Review - David Stein
 
+## Week 13
+
+* RESOURCES FROM CLASS:
+   - [Dave's Notes on Data and API](https://colonelpanix.notion.site/Data-and-APIs-14f1fa2e49d98098ac52f94f3f0350eb)
+   - [Dave's Teachable Machines](https://colonelpanix.notion.site/Code-2-Teachable-Machines-Review-Session-Dec-4-1301fa2e49d9810aaa57d63faaaa3301)
+
+
+* FINAL PROJECT:
+  - You will be presenting your project next week. Expect to spend about 5 minutes doing a presentation.
+  - I will be expecting that the project demonstrates your knowledge of all of the basic topics that we covered in the first 7 weeks. p5 functionality, variables, conditional statements, loops, functions, objects & classes and arrays. I really don't want people to use ChatGPT or AI code generation. The code should come from you and you should understand everything. If you use techniques that go beyond what I specifically taught, you should describe the techniques in your documentation and discuss how you learned about the techniques.
+  - Projects can be anything. They can be a game, artwork, data visualization, sound sketch, installation, etc. It should make up a combination of a couple of topics that we learn in the final 7 weeks of ICM.... i.e. Pixels, Sound, Body Capture, Games, etc.  Would be great if whatever you create you enter into the Winter Show!!! 
+
+
+
 ## Week 12
 
 * RESOURCES FROM CLASS:
