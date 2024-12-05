@@ -55,7 +55,7 @@ ICM Code 2024 Homework and Class Review - David Stein
 * Keyi -- [Final Progress](https://editor.p5js.org/kd3262/sketches/GuMD8DPqQ)
 * Han Bao -- [Final Project Blog](https://hushed-wednesday-c70.notion.site/Final-Project-1400cee77fe580c0a019c5b70e08ec4d?pvs=4)
 * Siming Lu -- [Final Project](https://siminglu.notion.site/Final-Project-12-5-updated-13c02d2708ba8037b5d7d6c1acb420b9?pvs=4)
-  * Your Name -- [Final](https://miro.com/app/board/uXjVKikLceg=/?share_link_id=136791768248), [Ripple Audio Visuals](https://editor.p5js.org/glaseagle/sketches/hmCIhxhsJ)
+* Michael Culleton -- [Final](https://miro.com/app/board/uXjVKikLceg=/?share_link_id=136791768248), [Ripple Audio Visuals](https://editor.p5js.org/glaseagle/sketches/hmCIhxhsJ)
 ***
 
 
