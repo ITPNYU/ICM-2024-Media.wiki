@@ -426,7 +426,7 @@ from Ellen (mostly).
   - [Visual Essays by The Pudding](https://pudding.cool/)
   - [Heartmonic (heart+harmonic)](https://www.thelisapark.com/work/heartmonic) and [Eunoia (Version 2)](https://www.thelisapark.com/work/eunoia2) by [Lisa Park](https://www.thelisapark.com/)
   - [Engaging the Data Science Community with Met Open Access API](https://www.metmuseum.org/blogs/collection-insights/2020/met-api-computer-learning)
-  - [45 Ways to Communicate Two Quantities](https://en.rockcontent.com/blog/45-ways-to-communicate-two-quantities/)
+  <!-- - [45 Ways to Communicate Two Quantities](https://en.rockcontent.com/blog/45-ways-to-communicate-two-quantities/) -->
 
 ### Final Project Assignment
 
