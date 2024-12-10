@@ -6,6 +6,10 @@
 |---------|
 | - [Week 7 Notes: HTML / CSS / DOM](https://www.notion.so/icm-nun-f24/Week-7-Notes-HTML-CSS-DOM-127d23c9b53b80158dd5d4845149fbb8?pvs=4)<br>- [Week 8 Notes: Images and Videos](https://www.notion.so/icm-nun-f24/Week-8-Notes-Images-and-Videos-127d23c9b53b80a9a6d8f5d5f0e65540?pvs=4)<br>- [Week 9 Notes: Pixels](https://www.notion.so/icm-nun-f24/Week-9-Notes-Pixels-127d23c9b53b80ac9c22ecccb57cad08?pvs=4)<br>- [Week 10 Notes: Sound I](https://icm-nun-f24.notion.site/Week-10-Notes-Sound-I-13bd23c9b53b80548c36e62e40fae22b?pvs=4)<br>- [Week 11 Notes: Sound II](https://icm-nun-f24.notion.site/Week-11-Notes-Sound-II-142d23c9b53b806aa413c7e55e14531c?pvs=4)<br>- [Week 12 Notes: Text and Type](https://icm-nun-f24.notion.site/Week-12-Notes-Text-and-Type-149d23c9b53b80c18d3cd8607d5f8085?pvs=4)<br>- [Week 13 Notes: Text and Data](https://icm-nun-f24.notion.site/Week-13-Text-and-Data-149d23c9b53b80e8ad25e01ec2be2c87?pvs=4)<br>|
 ***
+## Week 14: Final Presentation
+* [CLASS RESPONSE](https://docs.google.com/spreadsheets/d/1YJpa-MMSEAOi2LRy6a6E5nVS-Sqe1mbuuTvlLa-Lb28/edit?usp=sharing)  
+* DO: Post your documentation by Friday, December 13 12PM
+
 ## Week 13: Text and Data
 ### Resources from class:
 * [CLASS NOTES](https://icm-nun-f24.notion.site/Week-13-Text-and-Data-149d23c9b53b80e8ad25e01ec2be2c87?pvs=4)  
