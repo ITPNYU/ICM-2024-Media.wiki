@@ -34,6 +34,8 @@ Julia K -- [blog](https://jmy-k.notion.site/Final-AIC-API-157bda527a5080e8a263d4
 
 Jin - [Veinsight](https://oddiehan.notion.site/VEINSIGHT-158aaede3cab804e938ef6d25993d202?pvs=4)
 
+Racehl - [Sounds of Ten](https://handy-raja-adf.notion.site/Final-Project-12ad9b4cf2a68047b09cc816b298b22f?pvs=4)
+
 ## Week 12: Text and Type
 ### Resources from class:
 * [CLASS NOTES](https://icm-nun-f24.notion.site/Week-12-Notes-Text-and-Type-149d23c9b53b80c18d3cd8607d5f8085?pvs=4)  
