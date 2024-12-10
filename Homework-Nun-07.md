@@ -32,6 +32,8 @@ Alyssa -- [PCOMP & ICM Final - The Sinetactophone](https://alyssaitp.wordpress.c
 
 Julia K -- [blog](https://jmy-k.notion.site/Final-AIC-API-157bda527a5080e8a263d46873378d8f?pvs=4), [AIC API](https://editor.p5js.org/jmy-k/full/sd9NXvzwm)
 
+Jin - [Veinsight](https://oddiehan.notion.site/VEINSIGHT-158aaede3cab804e938ef6d25993d202?pvs=4)
+
 ## Week 12: Text and Type
 ### Resources from class:
 * [CLASS NOTES](https://icm-nun-f24.notion.site/Week-12-Notes-Text-and-Type-149d23c9b53b80c18d3cd8607d5f8085?pvs=4)  
