@@ -1013,4 +1013,4 @@ Thanks to [IMA Intro to ML for the Arts (Fall
 
 - Welcome and general notes
 - Final project presentations 🙌
-- Course evaluation
+- [Course evaluation](https://go.blueja.io/m3xFWTQPOUi0-0KR-vIMkQ)
