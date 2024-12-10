@@ -25,6 +25,7 @@
 Julia & Sofia -- [Blog Post](https://vigorous-azimuth-27b.notion.site/Among-Space-ICM-Final-Project-15147fd14f488013b9f0f77af153b1fc?pvs=4), [Among Space](https://editor.p5js.org/jdx7635/full/Voje1wCxW)
 
 Alyssa -- [PCOMP & ICM Final - The Sinetactophone](https://alyssaitp.wordpress.com/2024/12/09/pcomp-icm-final-the-sinetactophone/)
+Julia K -- [blog](https://jmy-k.notion.site/Final-AIC-API-157bda527a5080e8a263d46873378d8f?pvs=4), [AIC API] (https://editor.p5js.org/jmy-k/full/sd9NXvzwm)
 
 ## Week 12: Text and Type
 ### Resources from class:
