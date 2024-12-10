@@ -23,6 +23,7 @@
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code)
 
 Julia & Sofia -- [Blog Post](https://vigorous-azimuth-27b.notion.site/Among-Space-ICM-Final-Project-15147fd14f488013b9f0f77af153b1fc?pvs=4), [Among Space](https://editor.p5js.org/jdx7635/full/Voje1wCxW)
+Alyssa -- [PCOMP & ICM Final - The Sinetactophone](https://alyssaitp.wordpress.com/2024/12/09/pcomp-icm-final-the-sinetactophone/)
 
 ## Week 12: Text and Type
 ### Resources from class:
