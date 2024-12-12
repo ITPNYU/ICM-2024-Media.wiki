@@ -38,7 +38,7 @@ ICM Code 2024 Homework and Class Review - David Stein
 * Han Bao -- [Blog](https://hushed-wednesday-c70.notion.site/Final-Project-1400cee77fe580c0a019c5b70e08ec4d?pvs=4), [Code](https://editor.p5js.org/HanBao/sketches/ccUXpftRM)
 * Michael Culleton -- [Ripples](https://editor.p5js.org/glaseagle/sketches/BuS6RsQN2)
 * Vivian Jia -- [final_progresssktech](https://editor.p5js.org/Ayanoriri/sketches/RyiV1aIpq)
-* Luna Chen --[final blog](https://lunachen-itp-nyu.notion.site/Final-Concepts-13b71a8a396f8064b6f9cd99924afbd9), [code!!!please don't share with the public, since I haven't gotten full permission to share the full code!!!](https://editor.p5js.org/LunaChen/sketches/nxOqepEW1)
+* Luna Chen --[final blog](https://lunachen-itp-nyu.notion.site/Final-Concepts-13b71a8a396f8064b6f9cd99924afbd9), [code!!!please don't share with the public, since I haven't gotten full permission to share the full code!!! If you need to use it, please double-check with Jason Snell first!!!](https://editor.p5js.org/LunaChen/sketches/nxOqepEW1)
 * Yao & Laurel -- [Code](https://editor.p5js.org/yaoooo11/sketches/uicY4wCfi), [Blog](https://www.canva.com/design/DAGZDfExRvw/Ay2TF0AZy4g13mZ3PVUm6A/edit?utm_content=DAGZDfExRvw&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton),[Documentation](https://rose-sandalwood-9a8.notion.site/Final-project-Yao-Laurel-13cc4e898147804a9806c7e4c468c0f6?pvs=4)
 
 
