@@ -32,7 +32,7 @@ ICM Code 2024 Homework and Class Review - David Stein
    * Siming Lu -- [Final Project Blog](https://siminglu.notion.site/Final-Project-12-12-updated-13c02d2708ba8037b5d7d6c1acb420b9?pvs=4), [Final Project](https://editor.p5js.org/Siming2024/sketches/MTHMDxFGI)
    * Olivia Lee -- [blog](https://docblog-olee.glitch.me/projects/tinydeskVJ/), [code](https://editor.p5js.org/oliviaemlee/sketches/e5eQotsBQ)
 * Junqi -- [Blog](https://fuzzy-mask-71e.notion.site/Intro-to-Comp-Media-6fc8064ff5674186967266ebe722e216?pvs=4), [Foggy Window-Audio Memory Box](https://editor.p5js.org/JaceyLynn/sketches/Yv9hUDffr)
-* Sky & Jenn -- [code](https://editor.p5js.org/Sky-Seo/sketches/ygisP3rLC)
+* Sky & Jenn -- [code](https://editor.p5js.org/Sky-Seo/full/ygisP3rLC)
 
 ## Week 12
 
