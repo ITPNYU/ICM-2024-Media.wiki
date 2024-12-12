@@ -34,6 +34,8 @@ ICM Code 2024 Homework and Class Review - David Stein
 * Junqi -- [Blog](https://fuzzy-mask-71e.notion.site/Intro-to-Comp-Media-6fc8064ff5674186967266ebe722e216?pvs=4), [Foggy Window-Audio Memory Box](https://editor.p5js.org/JaceyLynn/sketches/Yv9hUDffr)
 * Sky & Jenn -- [code](https://editor.p5js.org/Sky-Seo/full/ygisP3rLC)
 * Rajeshwari -- [FINALS](https://editor.p5js.org/RajKotwal/sketches/ZeyTEI7V8)
+* tina yu -- [final](https://editor.p5js.org/tinaaayu/sketches/SSZQjEaVo)
+
 
 ## Week 12
 
@@ -45,7 +47,7 @@ ICM Code 2024 Homework and Class Review - David Stein
    - [Display Strings](https://editor.p5js.org/icm4.0/sketches/Bx95ZWp2z)
    - [Random Word Scramble](https://editor.p5js.org/icm4.0/sketches/cgHx2OeKd) | [Text Samples](https://drive.google.com/drive/folders/11CFgDQy2kaVU-VzTbNnmZjMqIVT1Im-m?usp=sharing)
    - [Count Words](https://editor.p5js.org/icm4.0/sketches/-mE9aOLiU)
-
+ 
 * READ AND WATCH:
    - Before you read: Spend some time looking at the Random Word Scramble](https://editor.p5js.org/icm4.0/sketches/cgHx2OeKd) and try and formulate your own theory about how to improve the algorithm to be better at generating "sensical" sequences of words.
    - Read [Machines Beat Humans on a Reading Test. But Do They Understand?](https://docs.google.com/document/d/18uBTpWsFT22fkcXlItcxg3Sl0LXz4ueNOGfVZV2gCdI/edit?usp=sharing)
