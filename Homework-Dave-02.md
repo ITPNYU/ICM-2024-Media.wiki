@@ -38,6 +38,7 @@ ICM Code 2024 Homework and Class Review - David Stein
 * Han Bao -- [Blog](https://hushed-wednesday-c70.notion.site/Final-Project-1400cee77fe580c0a019c5b70e08ec4d?pvs=4), [Code](https://editor.p5js.org/HanBao/sketches/ccUXpftRM)
 * Michael Culleton -- [Ripples](https://editor.p5js.org/glaseagle/sketches/BuS6RsQN2)
 * Vivian Jia -- [final_progresssktech](https://editor.p5js.org/Ayanoriri/sketches/RyiV1aIpq)
+* Luna Chen --[final blog](https://lunachen-itp-nyu.notion.site/Final-Concepts-13b71a8a396f8064b6f9cd99924afbd9)
 
 
 
