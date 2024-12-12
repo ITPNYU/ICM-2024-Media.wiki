@@ -25,6 +25,7 @@ ICM Code 2024 Homework and Class Review - David Stein
   - I will be expecting that the project demonstrates your knowledge of all of the basic topics that we covered in the first 7 weeks. p5 functionality, variables, conditional statements, loops, functions, objects & classes and arrays. I really don't want people to use ChatGPT or AI code generation. The code should come from you and you should understand everything. If you use techniques that go beyond what I specifically taught, you should describe the techniques in your documentation and discuss how you learned about the techniques.
   - Projects can be anything. They can be a game, artwork, data visualization, sound sketch, installation, etc. It should make up a combination of a couple of topics that we learn in the final 7 weeks of ICM.... i.e. Pixels, Sound, Body Capture, Games, etc.  Would be great if whatever you create you enter into the Winter Show!!! 
 
+* Final Project Links:
 •Keyi Ding -- [Final Code](https://editor.p5js.org/kd3262/sketches/aGA4u6Nk8)
 
 ## Week 12
