@@ -12,7 +12,7 @@ ICM Section 05 • Thursdays 12:10PM - 2:40PM EST in Room 407
 - [Week 11 Sound Synthesis](#week-11-sound-synthesis)
 - [Week 12 Text Data](#week-12-text-data)
 - [Week 13 prototype presentation](#week-13-prototype-presentation)
-    <!-- - [Week 14 Final Project Presentation](#week-14-final-project-presentation) -->
+- [Week 14 Final Project Presentation](#week-14-final-project-presentation)
 
 ##
 
@@ -476,3 +476,7 @@ from Ellen (mostly).
 - Submit your assignment on [our homework form](https://forms.gle/hKcFygpJhZ2boUR5A).
 
 - Course evaluation
+
+## Week 14 Final Project Presentation
+
+### [Week 14 Slides](https://docs.google.com/presentation/d/12CA0DXD1yzwfNoCbLQuokr28Ii8We7hHfbxWGGVARsc/edit#slide=id.p)
