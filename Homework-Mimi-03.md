@@ -23,6 +23,7 @@
    * Sana -- [Last ICM Post](https://saalimohamed17.wixsite.com/portfolio/post/last-icm-blog-threshold)
    * Taigen -- [digital forest](https://www.notion.so/Exploring-the-digital-forest-a-recursive-tree-growth-experience-15a154fb8e578093a8deea696444230f), [digital forest.p5js](https://editor.p5js.org/Taigen2457/sketches/1yqqOnu6G)
    * Ender - [Blog](https://enderversing.github.io/itp-blog/year/2024/fall/icm_media/weeks/week14.html), [Project](https://blackprint.surge.sh)
+   * Xueyu - [Blog](https://xueyuli.notion.site/Final-1538c08bfd9e808790a0e7bfffc7a060?pvs=4), [Project](https://editor.p5js.org/Xueyu333/sketches/mUGw87beG)
 
 
 ***
