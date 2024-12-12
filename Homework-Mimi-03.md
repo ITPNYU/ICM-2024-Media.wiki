@@ -27,7 +27,7 @@
    * Amanda - [Bustle Hustle NYC](https://editor.p5js.org/JK-Amanda-Goo/sketches/MTQe-B1FJ) / [Blog](https://www.notion.so/Bustle-hustle-NYC-15a921b65a5180c6a7b9e8de0607b2e7?pvs=4) 
    * Haoren - [Blog](https://neroah.notion.site/Final-Assignment-15af45f5127180acba0ec2c5a9de2fd8?pvs=4), [Traffic](https://editor.p5js.org/hz2315/sketches/P9UxXHbr8)
    * B - [Final Blog Post](https://www.bethanylwu.com/nyu-itp/icm-final)
-
+   * Fatma - [Apothecary Cabinet Thing That Half Works but Doesn't Look the Best :3]
 
 ***
 
