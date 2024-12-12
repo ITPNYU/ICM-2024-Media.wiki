@@ -30,6 +30,7 @@ ICM Code 2024 Homework and Class Review - David Stein
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code)
    * Keyi Ding -- [Final Code](https://editor.p5js.org/kd3262/sketches/aGA4u6Nk8)
    * Siming Lu -- [Final Project Blog](https://siminglu.notion.site/Final-Project-12-12-updated-13c02d2708ba8037b5d7d6c1acb420b9?pvs=4), [Final Project](https://editor.p5js.org/Siming2024/sketches/MTHMDxFGI)
+   * Olivia Lee -- [blog](https://docblog-olee.glitch.me/projects/tinydeskVJ/), [code](https://editor.p5js.org/oliviaemlee/sketches/e5eQotsBQ)
 
 
 ## Week 12
