@@ -22,6 +22,8 @@
    * Queenie -- [Chinese Bazi Fortune Telling Finals, Collaboration Project](https://queeniehsiao.notion.site/Chinese-Bazi-Fortune-Telling-Finals-Collaboration-Project-15a4c874b6ea80f1be7efc97c4219e1a?pvs=4), [Chinese Bazi Fortune Telling Finals](https://editor.p5js.org/qh-archives/full/n53TEWe_G)
    * Sana -- [Last ICM Post](https://saalimohamed17.wixsite.com/portfolio/post/last-icm-blog-threshold)
    * Taigen -- [digital forest](https://www.notion.so/Exploring-the-digital-forest-a-recursive-tree-growth-experience-15a154fb8e578093a8deea696444230f), [digital forest.p5js](https://editor.p5js.org/Taigen2457/sketches/1yqqOnu6G)
+   * Ender - [Blog](https://enderversing.github.io/itp-blog/year/2024/fall/icm_media/weeks/week14.html), [Project](https://blackprint.surge.sh)
+
 
 ***
 
