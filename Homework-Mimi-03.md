@@ -25,6 +25,7 @@
    * Ender - [Blog](https://enderversing.github.io/itp-blog/year/2024/fall/icm_media/weeks/week14.html), [Project](https://blackprint.surge.sh)
    * Xueyu - [Blog](https://xueyuli.notion.site/Final-1538c08bfd9e808790a0e7bfffc7a060?pvs=4), [Project](https://editor.p5js.org/Xueyu333/sketches/mUGw87beG)
    * Amanda - [Bustle Hustle NYC](https://editor.p5js.org/JK-Amanda-Goo/sketches/MTQe-B1FJ) / [Blog](https://www.notion.so/Bustle-hustle-NYC-15a921b65a5180c6a7b9e8de0607b2e7?pvs=4) 
+   * Haoren - [Blog](https://neroah.notion.site/Final-Assignment-15af45f5127180acba0ec2c5a9de2fd8?pvs=4), [Traffic](https://editor.p5js.org/hz2315/sketches/P9UxXHbr8)
 
 
 ***
