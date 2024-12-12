@@ -28,7 +28,7 @@
    * Haoren - [Blog](https://neroah.notion.site/Final-Assignment-15af45f5127180acba0ec2c5a9de2fd8?pvs=4), [Traffic](https://editor.p5js.org/hz2315/sketches/P9UxXHbr8)
    * B - [Final Blog Post](https://www.bethanylwu.com/nyu-itp/icm-final)
    * Fatma - [Apothecary Cabinet Thing That Half Works but Doesn't Look the Best :3](https://editor.p5js.org/itp-fatma/sketches/nWXQIYdV-)
-   * Fabri - [Collective Composite] (https://surya.website/blog/collective-composite)
+   * Fabri - [Collective Composite](https://surya.website/blog/collective-composite)
 
 ***
 
