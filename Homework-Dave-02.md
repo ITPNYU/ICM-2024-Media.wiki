@@ -36,6 +36,8 @@ ICM Code 2024 Homework and Class Review - David Stein
 * Rajeshwari -- [FINALS](https://editor.p5js.org/RajKotwal/sketches/ZeyTEI7V8)
 * tina yu -- [final](https://editor.p5js.org/tinaaayu/sketches/SSZQjEaVo)
 * Han Bao -- [Blog](https://hushed-wednesday-c70.notion.site/Final-Project-1400cee77fe580c0a019c5b70e08ec4d?pvs=4), [Code](https://editor.p5js.org/HanBao/sketches/ccUXpftRM)
+* Michael Culleton -- [Ripples](https://editor.p5js.org/glaseagle/sketches/BuS6RsQN2)
+
 
 
 ## Week 12
