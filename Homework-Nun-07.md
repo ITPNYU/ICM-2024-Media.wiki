@@ -36,6 +36,8 @@ Jin - [Veinsight](https://oddiehan.notion.site/VEINSIGHT-158aaede3cab804e938ef6d
 
 Rachel - [Sounds of Ten](https://handy-raja-adf.notion.site/Final-Project-12ad9b4cf2a68047b09cc816b298b22f?pvs=4)
 
+Ian - [ICM Final](https://iantofujackpeltonsitpblog.cargo.site/praese-vita)
+
 ## Week 12: Text and Type
 ### Resources from class:
 * [CLASS NOTES](https://icm-nun-f24.notion.site/Week-12-Notes-Text-and-Type-149d23c9b53b80c18d3cd8607d5f8085?pvs=4)  
