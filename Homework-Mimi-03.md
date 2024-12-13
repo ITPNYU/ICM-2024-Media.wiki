@@ -30,7 +30,7 @@
    * Fatma - [Apothecary Cabinet Thing That Half Works but Doesn't Look the Best :3](https://editor.p5js.org/itp-fatma/sketches/nWXQIYdV-)
    * Fabri - [Collective Composite](https://surya.website/blog/collective-composite)
    * Chloe - [Blog](https://boundless-ixora-7a2.notion.site/Final-1597791134c58087aebed78edc710c25?pvs=4), [RandomBlue](https://editor.p5js.org/ChloeYan/sketches/YVYjY07n3)
-
+*Noah - [Blog](https://www.notion.so/Final-Blog-Post-15a1cea3fe128079a759e3f38bc460bf?pvs=4)
 ***
 
 ## Week 12
