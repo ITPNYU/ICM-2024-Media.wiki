@@ -40,6 +40,9 @@ Ian - [ICM Final](https://iantofujackpeltonsitpblog.cargo.site/praese-vita)
 
 Billy - Moodbox: The Mood Picking Jukebox [Moodbox ICM Finals](https://billybil30itpday.notion.site/ICM-Finals-15bedbdaee028068be36d2a0feb5623a?pvs=4)
 
+Ray - [Finals](https://changeable-shock-cef.notion.site/Final-15c8f8dcfe95802fae07f83ffa13c2a0?pvs=4)
+
+
 ## Week 12: Text and Type
 ### Resources from class:
 * [CLASS NOTES](https://icm-nun-f24.notion.site/Week-12-Notes-Text-and-Type-149d23c9b53b80c18d3cd8607d5f8085?pvs=4)  
